@@ -10,18 +10,20 @@ Updated automatically with each successful weekly or manual workflow run. The se
 
 <!-- LATEST-BRIEFING:START -->
 
-## Selected links (2026-11-23)
+## Selected links (2026-11-29)
 
 > Automated source-linked leads, not independently verified findings.
 
 ### This week
 
+- **2026-11-24** [WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba](https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba) (WHO Headlines)
 - **2026-11-23** [Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628) (WHO Disease Outbreak News)
-- **2026-11-16** [Eritrea eliminates trachoma: a major public health milestone](https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone) (WHO NTD)
-- **2026-11-20** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630) (WHO Disease Outbreak News)
-- **2026-11-16** [More countries have antimicrobial resistance plans but patients still lack testing and treatment](https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment) (WHO Headlines)
-- **2026-11-19** [Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference](https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/) (Campaign Effectiveness resources)
+- **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
+- **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
+- **2026-11-27** [Progress toward measles elimination – worldwide, 2000–2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025) (WHO Weekly Epidemiological Record)
 - **2026-11-23** [Thailand Science Research and Innovation to invest in the Dengue Alliance](https://dndi.org/press-releases/2026/thailand-science-research-innovation-invest-dengue-alliance/) (DNDi)
+- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
+- **2026-11-24** [Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines](https://www.gavi.org/news/media-room/gavi-signs-agreement-serum-institute-india-secure-rapid-access-bundibugyo-vaccines) (Gavi, the Vaccine Alliance)
 
 ### Also worth reading
 
@@ -30,26 +32,38 @@ Updated automatically with each successful weekly or manual workflow run. The se
 - **2026-11-06** [Global leishmaniasis surveillance updates 2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#leishmaniasis-global-surveillance-2025) (WHO Weekly Epidemiological Record)
 - **2026-11-04** [Progress against neglected tropical diseases requires sustained action](https://www.who.int/news/item/04-11-2026-progress-against-neglected-tropical-diseases-requires-sustained-action) (WHO NTD)
 - **2026-11-04** [Two new candidate vaccines to join Ebola trial as treatment research advances](https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances) (WHO Headlines)
-- **2026-10-27** [Types of data requested to inform December 2026 COVID-19 vaccine antigen composition deliberations](https://www.who.int/news/item/27-10-2026-types-of-data-requested-to-inform-december-2026-covid-19-vaccine-antigen-composition-deliberations) (WHO Headlines)
+- **2026-11-16** [Eritrea eliminates trachoma: a major public health milestone](https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone) (WHO NTD)
 
 ### Upcoming events
 
-- **2026-11-25** [Webinar – Real gains, fragile progress: What the NTD road map mid-term evaluation tells us](https://www.who.int/news-room/events/detail/2026/11/25/default-calendar/webinar--real-gains--fragile-progress--what-the-ntd-road-map-mid-term-evaluation-tells-us) (WHO NTD)
-- **2026-11-25** [Francophone Webinar Series: Guiding malaria elimination interventions: a data-driven approach to resource optimization in Benin, West Africa](https://www.ammnet.org/seminars/francophone-webinar-series) (AMMnet Events)
 - **2026-11-30** [Strengthening Blackfly Surveillance for the Onchocerciasis Endgame](https://www.who.int/news-room/events/detail/2026/11/30/default-calendar/strengthening-blackfly-surveillance-for-the-onchocerciasis-endgame) (WHO NTD)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)
+- **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
 
 <details>
 <summary>Full source-linked briefing</summary>
 
-### RIDA Radar – briefing (2026-11-23)
+### RIDA Radar – briefing (2026-11-29)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
 News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Upcoming events cover the next 180 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
 
 #### Priority updates – last 7 days
+- **2026-11-27** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
+- **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
+- **2026-11-27** [Progress toward measles elimination – worldwide, 2000–2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025) (WHO Weekly Epidemiological Record)
+- **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
+- **2026-11-26** [WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment](https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment) (WHO Headlines)
+- **2026-11-24** [Influenza A(H5N1) - United States of America](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629) (WHO Disease Outbreak News)
+- **2026-11-24** [WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba](https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba) (WHO Headlines)
 - **2026-11-23** [Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628) (WHO Disease Outbreak News)
+- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
+- **2026-11-24** [2026 Meeting App on the Laptop](https://www.astmh.org/blog/October-2026/ASTMH-2026-Annual-Meeting-App) (ASTMH News)
+- **2026-11-24** [Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines](https://www.gavi.org/news/media-room/gavi-signs-agreement-serum-institute-india-secure-rapid-access-bundibugyo-vaccines) (Gavi, the Vaccine Alliance)
+- **2026-11-23** [Thailand Science Research and Innovation to invest in the Dengue Alliance](https://dndi.org/press-releases/2026/thailand-science-research-innovation-invest-dengue-alliance/) (DNDi)
+
+#### Other updates – 8–30 days ago
 - **2026-11-20** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630) (WHO Disease Outbreak News)
 - **2026-11-20** [Global poliomyelitis situation](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-46#polio-global-poliomyelitis-situation) (WHO Weekly Epidemiological Record)
 - **2026-11-20** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-46#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
@@ -59,10 +73,6 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-17** [Leaders commit to accelerate action on obesity prevention and control](https://www.who.int/news/item/17-11-2026-leaders-commit-to-accelerate-action-on-obesity-prevention-and-control) (WHO Headlines)
 - **2026-11-16** [Eritrea eliminates trachoma: a major public health milestone](https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone) (WHO NTD)
 - **2026-11-16** [More countries have antimicrobial resistance plans but patients still lack testing and treatment](https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment) (WHO Headlines)
-- **2026-11-19** [Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference](https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/) (Campaign Effectiveness resources)
-- **2026-11-23** [Thailand Science Research and Innovation to invest in the Dengue Alliance](https://dndi.org/press-releases/2026/thailand-science-research-innovation-invest-dengue-alliance/) (DNDi)
-
-#### Other updates – 8–30 days ago
 - **2026-11-15** [In memoriam: Professor Fred Newton Binka (1953−2026)](https://www.who.int/news/item/15-11-2026-in-memoriam--professor-fred-newton-binka-(1953-2026)) (WHO Global Malaria Programme)
 - **2026-11-14** [WHO issues first guidelines on type 1 diabetes for adults](https://www.who.int/news/item/14-11-2026-who-issues-first-guidelines-on-type-1-diabetes-for-adults) (WHO Headlines)
 - **2026-11-13** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
@@ -84,27 +94,19 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-04** [Six climate and health actions could save 1.6 million lives and deliver trillions in benefits each year](https://www.who.int/news/item/04-11-2026-six-climate-and-health-actions-could-save-1.6-million-lives-and-deliver-trillions-in-benefits-each-year) (WHO Headlines)
 - **2026-11-04** [Two new candidate vaccines to join Ebola trial as treatment research advances](https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances) (WHO Headlines)
 - **2026-11-02** [Public notice and comments on the proposed members of the Guideline Development Group for the WHO guideline for alleviating morbidity due to filarial lymphoedema](https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-guideline-development-group-for-the-who-guideline-for-alleviating-morbidity-due-to-filarial-lymphoedema) (WHO NTD)
-- **2026-11-02** [Shamonda virus in human - France](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623) (WHO Disease Outbreak News)
-- **2026-10-30** [Barbados eliminates mother-to-child transmission of HIV](https://www.who.int/news/item/30-10-2026-barbados-eliminates-mother-to-child-transmission-of-hiv) (WHO Headlines)
-- **2026-10-30** [Global respiratory virus activity: weekly update](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-43#respiratory-virus-activity-global-respiratory-virus-activity-weekly-update) (WHO Weekly Epidemiological Record)
-- **2026-10-30** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-43#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
-- **2026-10-30** [Influenza at the human-animal interface summary and risk assessment, 7 Oct 2026](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-43#human-animal-interface-influenza-summary-risk-assessment) (WHO Weekly Epidemiological Record)
-- **2026-10-29** [Announcement of candidates for the position of WHO Director-General](https://www.who.int/news/item/29-10-2026-announcement-of-candidates-for-the-position-of-who-director-general) (WHO Headlines)
-- **2026-10-28** [Statement by WHO Director-General Dr Tedros Adhanom Ghebreyesus concerning the train accident in Spain](https://www.who.int/news/item/28-10-2026-statement-by-who-director-general-dr-tedros-adhanom-ghebreyesus-concerning-the-train-accident-in-spain) (WHO Headlines)
-- **2026-10-27** [Types of data requested to inform December 2026 COVID-19 vaccine antigen composition deliberations](https://www.who.int/news/item/27-10-2026-types-of-data-requested-to-inform-december-2026-covid-19-vaccine-antigen-composition-deliberations) (WHO Headlines)
-- **2026-10-27** [Advancing Health Campaign Effectiveness: Lessons from the Collaborative Action Strategy Pilot Phase](https://campaigneffectiveness.org/advancing-health-campaign-effectiveness-lessons-from-the-collaborative-action-strategy-pilot-phase/) (Campaign Effectiveness)
 
 #### Upcoming events – by date
-- **2026-11-25** [Webinar – Real gains, fragile progress: What the NTD road map mid-term evaluation tells us](https://www.who.int/news-room/events/detail/2026/11/25/default-calendar/webinar--real-gains--fragile-progress--what-the-ntd-road-map-mid-term-evaluation-tells-us) (WHO NTD)
-- **2026-11-25** [Francophone Webinar Series: Guiding malaria elimination interventions: a data-driven approach to resource optimization in Benin, West Africa](https://www.ammnet.org/seminars/francophone-webinar-series) (AMMnet Events)
 - **2026-11-30** [Strengthening Blackfly Surveillance for the Onchocerciasis Endgame](https://www.who.int/news-room/events/detail/2026/11/30/default-calendar/strengthening-blackfly-surveillance-for-the-onchocerciasis-endgame) (WHO NTD)
 - **2026-12-01** [From laboratory capacity to environmental readiness: building African systems for innovative mosquito control technologies](https://www.ammnet.org/seminars/gene-drive-mosquitoes-and-other-innovative-approaches) (AMMnet Events)
+- **2026-12-02** [Last Day to Claim CME Credit](https://www.astmh.org/annual-meeting/2026RegPacket) (ASTMH Events)
 - **2026-12-15** [Webinar – From financing opportunities to results: What has worked and what comes next](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next) (WHO NTD)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)
+- **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
+- **2027-04-26** [Join AMMnet in Kigali for the 2027 AMMnet Annual Meeting!](https://www.ammnet.org/meetings/2027-ammnet-rwanda-meeting) (AMMnet Events)
 
 </details>
 
-Collection status: **2 source error(s)**. See [source report](data/errors.json).
+Collection status: **4 source error(s)**. See [source report](data/errors.json).
 
 <!-- LATEST-BRIEFING:END -->
 
