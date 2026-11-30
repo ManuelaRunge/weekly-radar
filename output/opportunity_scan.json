@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-11-29",
+  "generated_date": "2026-11-30",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
@@ -104,18 +104,6 @@
     ],
     "evergreen": [
       {
-        "id": "model-validation",
-        "title_or_hook": "When is an infectious disease model fit for purpose?",
-        "lane": "evergreen",
-        "why_it_fits": "Experience comparing and harmonising mathematical and simulation models.",
-        "core_angle_for_review": "Calibration, independent evidence, uncertainty, multiple outcomes and domain of applicability; validation is not proof of correctness.",
-        "recommended_format": "RIDA methods checklist and blog article",
-        "estimated_effort": "deep",
-        "best_channel": "RIDA",
-        "source_material": "Own model-validation principles; methodological papers; synthetic modelling comparisons.",
-        "status": "backlog"
-      },
-      {
         "id": "r-packages-2026",
         "title_or_hook": "Five R packages I kept coming back to in 2026",
         "lane": "evergreen",
@@ -152,15 +140,27 @@
         "status": "backlog"
       },
       {
-        "id": "multimalmodpy-workflow",
-        "title_or_hook": "What I learned building reproducible multi-model workflows",
+        "id": "model-validation",
+        "title_or_hook": "When is an infectious disease model fit for purpose?",
         "lane": "evergreen",
-        "why_it_fits": "Public software development and computational epidemiology experience.",
-        "core_angle_for_review": "Traceability, documented assumptions, input validation, tests and fair model comparisons.",
-        "recommended_format": "RIDA technical note plus adapted personal reflection",
+        "why_it_fits": "Experience comparing and harmonising mathematical and simulation models.",
+        "core_angle_for_review": "Calibration, independent evidence, uncertainty, multiple outcomes and domain of applicability; validation is not proof of correctness.",
+        "recommended_format": "RIDA methods checklist and blog article",
+        "estimated_effort": "deep",
+        "best_channel": "RIDA",
+        "source_material": "Own model-validation principles; methodological papers; synthetic modelling comparisons.",
+        "status": "backlog"
+      },
+      {
+        "id": "professional-lessons",
+        "title_or_hook": "Professional lessons from research and technical consulting",
+        "lane": "evergreen",
+        "why_it_fits": "Draws on research and analytical work across organisational settings.",
+        "core_angle_for_review": "A generalisable lesson about quality, communication, methods or collaboration, illustrated only with public, synthetic or appropriately anonymised examples.",
+        "recommended_format": "Personal LinkedIn post or reflective blog article",
         "estimated_effort": "medium",
-        "best_channel": "Both",
-        "source_material": "Public MultiMalModPy repository and documentation; synthetic reproducible examples.",
+        "best_channel": "Personal profile",
+        "source_material": "Own reflections; exclude client, colleague and employer-specific incidents or confidential facts.",
         "status": "backlog"
       }
     ]

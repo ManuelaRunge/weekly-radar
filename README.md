@@ -10,7 +10,7 @@ Updated automatically with each successful weekly or manual workflow run. The se
 
 <!-- LATEST-BRIEFING:START -->
 
-## Selected links (2026-11-29)
+## Selected links (2026-11-30)
 
 > Automated source-linked leads, not independently verified findings.
 
@@ -43,7 +43,7 @@ Updated automatically with each successful weekly or manual workflow run. The se
 <details>
 <summary>Full source-linked briefing</summary>
 
-### RIDA Radar – briefing (2026-11-29)
+### RIDA Radar – briefing (2026-11-30)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 

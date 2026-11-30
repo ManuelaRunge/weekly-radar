@@ -1,15 +1,15 @@
 # RIDA Radar – run notes
 
-Generated (UTC): 2026-11-29T08:32:27.226923+00:00
+Generated (UTC): 2026-11-30T19:04:52.313164+00:00
 
-Tag: `radar-20261129T083227Z-46243036319-1`
+Tag: `radar-20261130T190452Z-46491113556-1`
 
-[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/46243036319)
+[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/46491113556)
 
 ## Run summary
 
 - Eligible news from the last 7 days: **12**.
-- Eligible news from 8–30 days ago: **40**.
+- Eligible news from 8–30 days ago: **36**.
 - Upcoming events within 180 days: **7**.
 - Refreshed the reading inbox, public link index, editorial opportunities and ChatGPT preparation packet.
 - WHO leads within each news period; events are chronological.
@@ -26,7 +26,7 @@ Completed with **4 source error(s)**; coverage is incomplete.
 
 ## Briefing
 
-# RIDA Radar – briefing (2026-11-29)
+# RIDA Radar – briefing (2026-11-30)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
