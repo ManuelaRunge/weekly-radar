@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-11-30",
+  "generated_date": "2026-12-04",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -10,24 +10,31 @@
       "description": "Source items published within the last seven days",
       "items": [
         {
-          "title": "WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba",
-          "url": "https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba",
-          "date": "2026-11-24",
-          "publisher": "WHO Headlines",
-          "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
-          "date": "2026-11-23",
-          "publisher": "WHO Disease Outbreak News",
-          "topic": "Vaccines & immunisation"
+          "title": "Namibia eliminates trachoma as a public health problem",
+          "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+          "date": "2026-12-02",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
         },
         {
           "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
           "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
           "date": "2026-11-27",
           "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Multi-country outbreak of cholera",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak",
+          "date": "2026-12-04",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+          "date": "2026-12-03",
+          "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
         },
         {
@@ -45,25 +52,11 @@
           "topic": "Vaccines & immunisation"
         },
         {
-          "title": "Thailand Science Research and Innovation to invest in the Dengue Alliance",
-          "url": "https://dndi.org/press-releases/2026/thailand-science-research-innovation-invest-dengue-alliance/",
-          "date": "2026-11-23",
-          "publisher": "DNDi",
-          "topic": "Neglected tropical diseases"
-        },
-        {
           "title": "Major new funding announced for Gavi’s malaria vaccine programme",
           "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
           "date": "2026-11-27",
           "publisher": "Gavi, the Vaccine Alliance",
           "topic": "Malaria & subnational planning"
-        },
-        {
-          "title": "Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines",
-          "url": "https://www.gavi.org/news/media-room/gavi-signs-agreement-serum-institute-india-secure-rapid-access-bundibugyo-vaccines",
-          "date": "2026-11-24",
-          "publisher": "Gavi, the Vaccine Alliance",
-          "topic": "Vaccines & immunisation"
         }
       ]
     },
@@ -76,13 +69,6 @@
           "title": "Global report on neglected tropical diseases 2026: mid-term evaluation of the road map implementation",
           "url": "https://www.who.int/publications/i/item/9789240126220",
           "date": "2026-11-04",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Public notice and comments on the proposed members of the Guideline Development Group for the WHO guideline for alleviating morbidity due to filarial lymphoedema",
-          "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-guideline-development-group-for-the-who-guideline-for-alleviating-morbidity-due-to-filarial-lymphoedema",
-          "date": "2026-11-02",
           "publisher": "WHO NTD",
           "topic": "Neglected tropical diseases"
         },
@@ -108,11 +94,18 @@
           "topic": "Vaccines & immunisation"
         },
         {
-          "title": "Eritrea eliminates trachoma: a major public health milestone",
-          "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
-          "date": "2026-11-16",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
+          "title": "WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba",
+          "url": "https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba",
+          "date": "2026-11-24",
+          "publisher": "WHO Headlines",
+          "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+          "date": "2026-11-23",
+          "publisher": "WHO Disease Outbreak News",
+          "topic": "Vaccines & immunisation"
         }
       ]
     },
@@ -122,9 +115,16 @@
       "description": "Events with recorded dates in the next 180 days",
       "items": [
         {
-          "title": "Strengthening Blackfly Surveillance for the Onchocerciasis Endgame",
-          "url": "https://www.who.int/news-room/events/detail/2026/11/30/default-calendar/strengthening-blackfly-surveillance-for-the-onchocerciasis-endgame",
-          "date": "2026-11-30",
+          "title": "Panel Discussion From Data to Action: How AMMnet’s Francophone Chapters Can Support National Malaria Control Programmes",
+          "url": "https://www.ammnet.org/seminars/from-data-to-action",
+          "date": "2026-12-04",
+          "publisher": "AMMnet Events",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
+          "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing",
+          "date": "2026-12-15",
           "publisher": "WHO NTD",
           "topic": "Neglected tropical diseases"
         },
