@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "generated_date": "2026-12-04",
+  "schema_version": 2,
+  "generated_date": "2026-12-05",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -17,10 +17,10 @@
           "topic": "Neglected tropical diseases"
         },
         {
-          "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-          "date": "2026-11-27",
-          "publisher": "WHO Headlines",
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "date": "2026-12-04",
+          "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
         },
         {
@@ -36,27 +36,6 @@
           "date": "2026-12-03",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
-        },
-        {
-          "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-          "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-          "date": "2026-11-27",
-          "publisher": "WHO Headlines",
-          "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Progress toward measles elimination – worldwide, 2000–2025",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025",
-          "date": "2026-11-27",
-          "publisher": "WHO Weekly Epidemiological Record",
-          "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Major new funding announced for Gavi’s malaria vaccine programme",
-          "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-          "date": "2026-11-27",
-          "publisher": "Gavi, the Vaccine Alliance",
-          "topic": "Malaria & subnational planning"
         }
       ]
     },
@@ -66,32 +45,11 @@
       "description": "Source items dated 8–30 days ago",
       "items": [
         {
-          "title": "Global report on neglected tropical diseases 2026: mid-term evaluation of the road map implementation",
-          "url": "https://www.who.int/publications/i/item/9789240126220",
-          "date": "2026-11-04",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
-        {
           "title": "Global leishmaniasis surveillance updates 2025",
           "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#leishmaniasis-global-surveillance-2025",
           "date": "2026-11-06",
           "publisher": "WHO Weekly Epidemiological Record",
           "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Progress against neglected tropical diseases requires sustained action",
-          "url": "https://www.who.int/news/item/04-11-2026-progress-against-neglected-tropical-diseases-requires-sustained-action",
-          "date": "2026-11-04",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Two new candidate vaccines to join Ebola trial as treatment research advances",
-          "url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
-          "date": "2026-11-04",
-          "publisher": "WHO Headlines",
-          "topic": "Vaccines & immunisation"
         },
         {
           "title": "WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba",
@@ -106,28 +64,35 @@
           "date": "2026-11-23",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+          "date": "2026-11-27",
+          "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Eritrea eliminates trachoma: a major public health milestone",
+          "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
+          "date": "2026-11-16",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Schistosomiasis and soil-transmitted helminthiases: progress report, 2025",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#sth-schistosomiasis-and-soil-transmitted-helminthiases-progress-report-2025",
+          "date": "2026-11-13",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Neglected tropical diseases"
         }
       ]
     },
     {
       "id": "upcoming",
-      "title": "Upcoming events",
-      "description": "Events with recorded dates in the next 180 days",
+      "title": "Conferences & other events",
+      "description": "Events in the next 180 days; hybrid events are labelled",
       "items": [
-        {
-          "title": "Panel Discussion From Data to Action: How AMMnet’s Francophone Chapters Can Support National Malaria Control Programmes",
-          "url": "https://www.ammnet.org/seminars/from-data-to-action",
-          "date": "2026-12-04",
-          "publisher": "AMMnet Events",
-          "topic": "Malaria & subnational planning"
-        },
-        {
-          "title": "Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
-          "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing",
-          "date": "2026-12-15",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
         {
           "title": "MalVax 2027",
           "url": "https://www.malvax.org/",
@@ -136,11 +101,39 @@
           "topic": "Malaria & subnational planning"
         },
         {
+          "title": "Diagnostikkurs in medizinischer Parasitologie: Malaria+",
+          "url": "https://www.swisstph.ch/en/study-with-us/postgraduate/diagnostikkurse-in-medizinischer-parasitologie",
+          "date": "2027-02-25",
+          "publisher": "Swiss TPH Events",
+          "topic": "Malaria & subnational planning"
+        },
+        {
           "title": "9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda",
           "url": "https://www.mim-africa.org/mim-2027-registration",
           "date": "2027-04-26",
           "publisher": "MIM Society",
           "topic": "Malaria & subnational planning"
+        }
+      ]
+    },
+    {
+      "id": "webinars",
+      "title": "Webinars & online seminars",
+      "description": "Confirmed online events in the next 30 days",
+      "items": [
+        {
+          "title": "Online Information Session: Global Health Systems and Management",
+          "url": "https://jobs.swisstph.ch/Vacancies/1255/Application/CheckLogin/2?lang=eng",
+          "date": "2026-12-10",
+          "publisher": "Swiss TPH Events",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
+          "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing",
+          "date": "2026-12-15",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
         }
       ]
     }
