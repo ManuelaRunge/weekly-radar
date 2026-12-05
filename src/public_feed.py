@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from formatting import display_text
-from selection import select_items, source_rank, event_format
+from selection import select_items, source_rank
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,7 +23,7 @@ TOPIC = re.compile(
     r"vector.borne|epidemiolog\w*|epidemic\w*|outbreak|surveillance|"
     r"stratif\w*|tailor\w*|modelling|modeling|forecast\w*|"
     r"campaign effectiveness|health financing|health systems|"
-    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics|AI (?:for|in) (?:\w+ ){0,4}(?:health|medicine)|artificial intelligence|machine learning)\b",
+    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics)\b",
     re.I,
 )
 GENERAL = re.compile(
@@ -49,12 +49,11 @@ JUNK = re.compile(
     re.I,
 )
 SKIP_STATES = {"ignored", "rejected", "archived", "private", "do_not_publish"}
-MAX_ITEMS = {"this_week": 30, "previous_week": 6, "upcoming": 8, "webinars": 8}
+MAX_ITEMS = {"this_week": 12, "previous_week": 6, "upcoming": 8}
 SECTION_INFO = {
     "this_week": ("This week", "Source items published within the last seven days"),
     "previous_week": ("Also worth reading", "Source items dated 8–30 days ago"),
-    "upcoming": ("Conferences & other events", "Events in the next 180 days; hybrid events are labelled"),
-    "webinars": ("Webinars & online seminars", "Confirmed online events in the next 180 days"),
+    "upcoming": ("Upcoming events", "Events with recorded dates in the next 180 days"),
 }
 
 
@@ -122,8 +121,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
     buckets = {
         "this_week": groups["last_7_days"],
         "previous_week": groups["last_30_days"],
-        "upcoming": [i for i in groups["event"] if event_format(i)!="online"],
-        "webinars": [i for i in groups["event"] if event_format(i)=="online"],
+        "upcoming": groups["event"],
     }
     output = []
     for key, candidates in buckets.items():
@@ -138,13 +136,10 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
             if str(item.get("verification", "")).lower() == "rejected":
                 continue
             score = topic_score(item)
-            if key == "this_week" and JUNK.search(item.get("title", "")) and item.get("title", "").lower() != "highlighted signals and events":
-                continue
-            if score < 4 and key != "this_week":
+            if score < 4:
                 continue
             title = display_text(item.get("title", "")).strip()
-            if event_format(item)=="hybrid": title += " [Hybrid]"
-            date = str(item.get("event_date") if key in ("upcoming", "webinars") else item.get("published_date"))
+            date = str(item.get("event_date") if key == "upcoming" else item.get("published_date"))
             url_id = canonical_url(raw_url)
             title_id = (re.sub(r"\W+", " ", title.casefold()).strip(), date)
             if url_id in seen_urls or title_id in seen_titles:
@@ -160,7 +155,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
                 "_score": score,
                 "_source_rank": source_rank(item),
             })
-        if key in ("upcoming", "webinars"):
+        if key == "upcoming":
             selected.sort(key=lambda i: (i["date"], -i["_score"], i["_source_rank"], i["title"]))
         else:
             selected.sort(key=lambda i: (i["_source_rank"], -i["_score"], -int(i["date"].replace("-", "")), i["title"]))
@@ -173,7 +168,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
 
 def build_public_feed(items: list[dict], today: dt.date) -> dict:
     return {
-        "schema_version": 2,
+        "schema_version": 1,
         "generated_date": today.isoformat(),
         "status": "automated_source_discovery_not_independently_verified",
         "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",

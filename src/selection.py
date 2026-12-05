@@ -31,16 +31,6 @@ def source_rank(item):
     return 2
 
 
-def event_format(item):
-    explicit = item.get('event_format', '').lower()
-    if explicit in ('hybrid', 'in_person', 'online'):
-        return explicit
-    title = str(item.get('title', ''))
-    if re.search(r'\bhybrid\b', title, re.I): return 'hybrid'
-    if re.search(r'\bwebinar\b|\bonline (?:seminar|session|workshop|course|event|information session)\b|\bvirtual (?:seminar|meeting|workshop|event)\b', title, re.I): return 'online'
-    return 'unknown'
-
-
 def item_kind(item, today):
     if excluded(item):
         return None

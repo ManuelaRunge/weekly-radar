@@ -27,14 +27,10 @@ def clean_url(url):
 def record(title,url,source,category,method,**kw):
     url=clean_url(url)
     if re.search(r'\bSNT\b|subnational[ -]tailoring', title, re.I):category='snt'
-    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title.strip()[:220],url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),event_format=kw.get('event_format',''),verification='unverified',editorial_status='inbox')
+    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title.strip()[:220],url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),verification='unverified',editorial_status='inbox')
 
 def date_from_text(text):
     text=str(text).strip()
-    dotted=re.search(r'\b(\d{2})\.(\d{2})\.(\d{4})\b',text)
-    if dotted:
-        date=f'{dotted[3]}-{dotted[2]}-{dotted[1]}'
-        if parse_date(date):return date
     iso=re.search(r'(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)',text)
     if iso and parse_date(iso.group()):return iso.group()
     match=re.search(r'\b(\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+([A-Za-z]+)\s+(\d{4})\b',text)
@@ -179,7 +175,7 @@ def parse_cards(html, source):
         date_node=card.select_one(source['date_selector']) if source.get('date_selector') else card
         date=date_from_text(date_node.get('datetime') or date_node.get_text(' ',strip=True)) if date_node else ''
         dates={'event_date' if source.get('date_type')=='event' else 'published_date':date}
-        item=record(title,link,source['name'],source['category'],'cards',event_format=source.get('event_format',''),**dates)
+        item=record(title,link,source['name'],source['category'],'cards',**dates)
         if source.get('summary_selector'):
             summary=card.select_one(source['summary_selector'])
             if summary:item['notes']=summary.get_text(' ',strip=True)[:1000]
@@ -262,7 +258,7 @@ def run():
                 if item['id'] not in existing:existing[item['id']]=item
                 elif existing[item['id']].get('method')!='manual':
                     # Refresh source metadata while retaining first_seen and review state.
-                    for field in ('title','source','category','method','published_date','event_date','notes','event_format'):
+                    for field in ('title','source','category','method','published_date','event_date','notes'):
                         if item[field]:existing[item['id']][field]=item[field]
         except Exception as exc:
             errors.append({'source':source['name'],'error':str(exc)[:250]})
@@ -274,7 +270,7 @@ def run():
             else:
                 # Manual metadata takes precedence over a discovered link, while
                 # preserving its first-seen date and any editorial review state.
-                for field in ('title','source','category','method','published_date','event_date','notes','event_format'):
+                for field in ('title','source','category','method','published_date','event_date','notes'):
                     if item[field]:existing[item['id']][field]=item[field]
     (ROOT/'data').mkdir(exist_ok=True)
     previous.write_text(json.dumps(sorted(existing.values(),key=lambda x:x['first_seen'],reverse=True),indent=2,ensure_ascii=False)+'\n',encoding='utf-8')

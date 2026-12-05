@@ -51,18 +51,12 @@ class PublicFeedTests(unittest.TestCase):
         sections = {s['id']: s['items'] for s in feed['sections']}
         self.assertEqual([v['title'] for v in sections['this_week']], ['Malaria vaccine assessment'])
         self.assertEqual({v['title'] for v in sections['previous_week']}, {'Neglected tropical diseases report','Malaria report from a month ago'})
-        self.assertEqual([v['title'] for v in sections['webinars']], ['Upcoming malaria webinar'])
+        self.assertEqual([v['title'] for v in sections['upcoming']], ['Upcoming malaria webinar'])
         data = str(feed)
         self.assertNotIn('PRIVATE editorial note', data)
         self.assertNotIn('first_seen', data)
         self.assertNotIn('why_it_fits', data)
         self.assertNotIn('Malaria report outside the news window', data)
-
-    def test_current_week_does_not_drop_dated_who_news_for_missing_keywords(self):
-        item=example('Update on Chapare virus disease in Bolivia')
-        self.assertEqual(topic_score(item),0)
-        sections=public_sections([item],TODAY)
-        self.assertEqual([i['title'] for i in sections[0]['items']],[item['title']])
 
     def test_duplicate_urls_and_titles(self):
         same = example('Malaria disease surveillance')
@@ -97,7 +91,7 @@ class PublicFeedTests(unittest.TestCase):
         feed=public_sections([specialist,who,financing,event],TODAY)
         self.assertEqual(feed[0]['items'][0]['publisher'],'WHO Headlines')
         self.assertIn('Domestic budget allocation approved',[i['title'] for i in feed[0]['items']])
-        self.assertEqual(len(feed[3]['items']),1)
+        self.assertEqual(len(feed[2]['items']),1)
 
     def test_malformed_url_is_excluded_before_ranking(self):
         malformed=example('Malaria report',url='https://[broken')

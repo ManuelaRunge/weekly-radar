@@ -98,7 +98,3 @@ The README's `LATEST-BRIEFING` comment markers delimit the generated content; ke
 
 Keep this repository private initially. Reuse generic code, not employer proprietary assets or project information. Link back to original sources. Avoid redistributing full articles and copyrighted images. If using an external AI API, review the privacy and copyright implications of the material you send.
 
-
-## Event sections and weekly links
-
-Conferences & other events and Webinars & online seminars both retain the 180-day horizon. Only confirmed online sessions move to the webinar section; hybrid events stay in the general calendar. The source configuration is unchanged from before the webinar update. The public This week list includes up to 30 eligible dated news entries, without the extra title-keyword score filter, retaining the seven-day window and WHO priority. Older-news selection remains unchanged. Public schema 2 adds webinars, while the website also supports schema 1.
