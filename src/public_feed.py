@@ -23,7 +23,7 @@ TOPIC = re.compile(
     r"vector.borne|epidemiolog\w*|epidemic\w*|outbreak|surveillance|"
     r"stratif\w*|tailor\w*|modelling|modeling|forecast\w*|"
     r"campaign effectiveness|health financing|health systems|"
-    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics|AI (?:for|in) (?:health|medicine)|artificial intelligence|machine learning)\b",
+    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics|AI (?:for|in) (?:\w+ ){0,4}(?:health|medicine)|artificial intelligence|machine learning)\b",
     re.I,
 )
 GENERAL = re.compile(

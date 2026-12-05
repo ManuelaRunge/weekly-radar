@@ -35,6 +35,6 @@ class WebinarTests(unittest.TestCase):
         self.assertEqual(item['published_date'],'')
 
     def test_ai_health_is_relevant(self):
-        self.assertGreaterEqual(topic_score(dict(title='AI for health symposium')),4)
+        self.assertGreaterEqual(topic_score(dict(title='AI for Advancing Health in Resource-Limited Settings')),4)
 
 if __name__=='__main__':unittest.main()
