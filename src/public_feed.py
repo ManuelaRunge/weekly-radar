@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from formatting import display_text
-from selection import select_items, source_rank
+from selection import select_items, source_rank, event_format
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,7 +23,7 @@ TOPIC = re.compile(
     r"vector.borne|epidemiolog\w*|epidemic\w*|outbreak|surveillance|"
     r"stratif\w*|tailor\w*|modelling|modeling|forecast\w*|"
     r"campaign effectiveness|health financing|health systems|"
-    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics)\b",
+    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics|AI (?:for|in) (?:health|medicine)|artificial intelligence|machine learning)\b",
     re.I,
 )
 GENERAL = re.compile(
@@ -49,11 +49,12 @@ JUNK = re.compile(
     re.I,
 )
 SKIP_STATES = {"ignored", "rejected", "archived", "private", "do_not_publish"}
-MAX_ITEMS = {"this_week": 12, "previous_week": 6, "upcoming": 8}
+MAX_ITEMS = {"this_week": 12, "previous_week": 6, "upcoming": 8, "webinars": 8}
 SECTION_INFO = {
     "this_week": ("This week", "Source items published within the last seven days"),
     "previous_week": ("Also worth reading", "Source items dated 8–30 days ago"),
-    "upcoming": ("Upcoming events", "Events with recorded dates in the next 180 days"),
+    "upcoming": ("Conferences & other events", "Events in the next 180 days; hybrid events are labelled"),
+    "webinars": ("Webinars & online seminars", "Confirmed online events in the next 30 days"),
 }
 
 
@@ -121,7 +122,8 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
     buckets = {
         "this_week": groups["last_7_days"],
         "previous_week": groups["last_30_days"],
-        "upcoming": groups["event"],
+        "upcoming": [i for i in groups["event"] if event_format(i)!="online"],
+        "webinars": [i for i in groups["event"] if event_format(i)=="online"],
     }
     output = []
     for key, candidates in buckets.items():
@@ -139,7 +141,8 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
             if score < 4:
                 continue
             title = display_text(item.get("title", "")).strip()
-            date = str(item.get("event_date") if key == "upcoming" else item.get("published_date"))
+            if event_format(item)=="hybrid": title += " [Hybrid]"
+            date = str(item.get("event_date") if key in ("upcoming", "webinars") else item.get("published_date"))
             url_id = canonical_url(raw_url)
             title_id = (re.sub(r"\W+", " ", title.casefold()).strip(), date)
             if url_id in seen_urls or title_id in seen_titles:
@@ -155,7 +158,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
                 "_score": score,
                 "_source_rank": source_rank(item),
             })
-        if key == "upcoming":
+        if key in ("upcoming", "webinars"):
             selected.sort(key=lambda i: (i["date"], -i["_score"], i["_source_rank"], i["title"]))
         else:
             selected.sort(key=lambda i: (i["_source_rank"], -i["_score"], -int(i["date"].replace("-", "")), i["title"]))
@@ -168,7 +171,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
 
 def build_public_feed(items: list[dict], today: dt.date) -> dict:
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_date": today.isoformat(),
         "status": "automated_source_discovery_not_independently_verified",
         "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
