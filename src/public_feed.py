@@ -49,12 +49,12 @@ JUNK = re.compile(
     re.I,
 )
 SKIP_STATES = {"ignored", "rejected", "archived", "private", "do_not_publish"}
-MAX_ITEMS = {"this_week": 12, "previous_week": 6, "upcoming": 8, "webinars": 8}
+MAX_ITEMS = {"this_week": 30, "previous_week": 6, "upcoming": 8, "webinars": 8}
 SECTION_INFO = {
     "this_week": ("This week", "Source items published within the last seven days"),
     "previous_week": ("Also worth reading", "Source items dated 8–30 days ago"),
     "upcoming": ("Conferences & other events", "Events in the next 180 days; hybrid events are labelled"),
-    "webinars": ("Webinars & online seminars", "Confirmed online events in the next 30 days"),
+    "webinars": ("Webinars & online seminars", "Confirmed online events in the next 180 days"),
 }
 
 
@@ -138,7 +138,9 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
             if str(item.get("verification", "")).lower() == "rejected":
                 continue
             score = topic_score(item)
-            if score < 4:
+            if key == "this_week" and JUNK.search(item.get("title", "")) and item.get("title", "").lower() != "highlighted signals and events":
+                continue
+            if score < 4 and key != "this_week":
                 continue
             title = display_text(item.get("title", "")).strip()
             if event_format(item)=="hybrid": title += " [Hybrid]"

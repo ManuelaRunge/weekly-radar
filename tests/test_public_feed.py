@@ -58,6 +58,12 @@ class PublicFeedTests(unittest.TestCase):
         self.assertNotIn('why_it_fits', data)
         self.assertNotIn('Malaria report outside the news window', data)
 
+    def test_current_week_does_not_drop_dated_who_news_for_missing_keywords(self):
+        item=example('Update on Chapare virus disease in Bolivia')
+        self.assertEqual(topic_score(item),0)
+        sections=public_sections([item],TODAY)
+        self.assertEqual([i['title'] for i in sections[0]['items']],[item['title']])
+
     def test_duplicate_urls_and_titles(self):
         same = example('Malaria disease surveillance')
         variants = [same, dict(same, url=same['url'] + '?utm_source=mail'),

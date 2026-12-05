@@ -15,13 +15,13 @@ def render_briefing(items, today):
     lines=[f'# RIDA Radar – briefing ({today.isoformat()})','',
            '> Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.', '',
            'News covers the previous 30 days, with the last 7 days first and WHO leading within each period. '
-           'Conferences and other events cover the next 180 days; webinars and online seminars cover the next 30 days, soonest first. '
+           'Conferences and other events cover the next 180 days; webinars and online seminars cover the next 180 days, soonest first. '
            'Undated leads remain in data/items.json and are excluded from recent news.']
     for kind,heading,limit in (
         ('last_7_days','Priority updates – last 7 days',30),
         ('last_30_days','Other updates – 8–30 days ago',30),
-        ('event','Conferences & other events – by date',20),
-        ('webinar','Webinars & online seminars – next 30 days',20),
+        ('event','Conferences & other events',20),
+        ('webinar','Webinars & online seminars',20),
     ):
         lines.extend(['',f'## {heading}'])
         for item in groups[kind][:limit]:

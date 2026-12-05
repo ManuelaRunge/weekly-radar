@@ -38,13 +38,5 @@
  {"name":"FESTMIH Congress","url":"https://www.festmih.eu/pages/biennial-congress","category":"events","method":"page","priority":"core"},
  {"name":"RSTMH Events","url":"https://www.rstmh.org/events","category":"events","method":"page","priority":"core"},
  {"name":"RSTMH News","url":"https://www.rstmh.org/news","category":"global-health","method":"page","priority":"core"},
- {"name":"EPIDEMICS","url":"https://www.elsevier.com/events/conferences/all/international-conference-on-infectious-disease-dynamics","category":"events","method":"page","priority":"core"},
- {"name":"Swiss TPH Events","url":"https://www.swisstph.ch/en/about/events/eventsdb/","category":"events","method":"cards","priority":"core","item_selector":".event-card","title_selector":"h3 a","date_selector":".timestamp .date","date_type":"event","summary_selector":".meta"},
- {"name":"Epinowcast Seminars","url":"https://www.epinowcast.org/seminars.html","category":"events","method":"cards","priority":"core","item_selector":"table.quarto-listing-table tbody tr","title_selector":"a.listing-title","date_selector":".listing-date","date_type":"event","event_format":"online"},
- {"name":"Swiss Society for Infectious Diseases","url":"https://www.sginf.ch/events/","category":"events","method":"page","priority":"core"},
- {"name":"HealthAI Events","url":"https://healthai.agency/events/","category":"events","method":"page","priority":"core"},
- {"name":"LSHTM Modelling Events","url":"https://www.lshtm.ac.uk/newsevents/events/series/centre-mathematical-modelling-infectious-diseases","category":"events","method":"page","priority":"core"},
- {"name":"SIMID Courses","url":"https://www.simid.be/courses/","category":"events","method":"page","priority":"core"},
- {"name":"ESCMID Events","url":"https://www.escmid.org/congress-events/event-calendar/","category":"events","method":"page","priority":"core"},
- {"name":"ITU AI for Good","url":"https://aiforgood.itu.int/","category":"events","method":"page","priority":"core"}
+ {"name":"EPIDEMICS","url":"https://www.elsevier.com/events/conferences/all/international-conference-on-infectious-disease-dynamics","category":"events","method":"page","priority":"core"}
 ]

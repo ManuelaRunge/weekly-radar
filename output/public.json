@@ -36,6 +36,41 @@
           "date": "2026-12-03",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
+        },
+        {
+          "title": "Highlighted signals and events",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#signals-highlighted-signals-and-events",
+          "date": "2026-12-04",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Update on Chapare virus disease in the Plurinational State of Bolivia",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#chapare-update",
+          "date": "2026-12-04",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis",
+          "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis",
+          "date": "2026-12-01",
+          "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "2026 Annual Meeting Photos",
+          "url": "https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos",
+          "date": "2026-12-03",
+          "publisher": "ASTMH News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "DNDi thanks departing Executive Director Luis Pizarro",
+          "url": "https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/",
+          "date": "2026-12-03",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
         }
       ]
     },
@@ -119,7 +154,7 @@
     {
       "id": "webinars",
       "title": "Webinars & online seminars",
-      "description": "Confirmed online events in the next 30 days",
+      "description": "Confirmed online events in the next 180 days",
       "items": [
         {
           "title": "Online Information Session: Global Health Systems and Management",

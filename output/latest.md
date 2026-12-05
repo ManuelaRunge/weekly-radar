@@ -2,7 +2,7 @@
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
-News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Conferences and other events cover the next 180 days; webinars and online seminars cover the next 30 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
+News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Conferences and other events cover the next 180 days; webinars and online seminars cover the next 180 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
 
 ## Priority updates – last 7 days
 - **2026-12-04** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) (WHO Disease Outbreak News)
@@ -47,7 +47,7 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-06** [Global leishmaniasis surveillance updates 2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#leishmaniasis-global-surveillance-2025) (WHO Weekly Epidemiological Record)
 - **2026-11-06** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
 
-## Conferences & other events – by date
+## Conferences & other events
 - **2026-12-07** [Health in Detention](https://www.swisstph.ch/en/study-with-us/postgraduate/health-in-detention) (Swiss TPH Events)
 - **2027-01-25** [Foundations of International Health Management](https://www.swisstph.ch/en/study-with-us/postgraduate/foundations-of-international-health-management) (Swiss TPH Events)
 - **2027-01-27** [Applied Biostatistics: Regression Models and Confounding](https://www.swisstph.ch/en/study-with-us/postgraduate/mas-in-public-health) (Swiss TPH Events)
@@ -61,7 +61,7 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
 - **2027-04-26** [Join AMMnet in Kigali for the 2027 AMMnet Annual Meeting!](https://www.ammnet.org/meetings/2027-ammnet-rwanda-meeting) (AMMnet Events)
 
-## Webinars & online seminars – next 30 days
+## Webinars & online seminars
 - **2026-12-10** [Online Information Session: Global Health Systems and Management](https://jobs.swisstph.ch/Vacancies/1255/Application/CheckLogin/2?lang=eng) (Swiss TPH Events)
 - **2026-12-15** [Webinar – From financing opportunities to results: What has worked and what comes next](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next) (WHO NTD)
 - **2026-12-15** [Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing) (WHO NTD)
