@@ -8,6 +8,10 @@
     "error": "403 Client Error: Forbidden for url: https://www.cor-ntd.org/"
   },
   {
+    "source": "AMMnet",
+    "error": "No content cards found; check source layout and selectors"
+  },
+  {
     "source": "RSTMH Events",
     "error": "403 Client Error: Forbidden for url: https://www.rstmh.org/events"
   },

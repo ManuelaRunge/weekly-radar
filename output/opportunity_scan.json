@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-04",
+  "generated_date": "2026-12-07",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
@@ -18,11 +18,11 @@
         "status": "unreviewed_discovery_lead"
       },
       {
-        "title_or_hook": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+        "title_or_hook": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
         "lane": "timely",
-        "source_date": "2026-11-27",
-        "source_url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-        "publisher": "WHO Headlines",
+        "source_date": "2026-12-04",
+        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+        "publisher": "WHO Disease Outbreak News",
         "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
         "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
         "recommended_format": "Source-linked research commentary",
@@ -58,63 +58,9 @@
         "best_channel": "Personal profile",
         "source_material": "Original linked publication (must be read and checked before posting)",
         "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Historic low in measles deaths, but immunization gaps threaten progress",
-        "lane": "timely",
-        "source_date": "2026-11-27",
-        "source_url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-        "publisher": "WHO Headlines",
-        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
-        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
-        "recommended_format": "Brief evidence-focused commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Progress toward measles elimination – worldwide, 2000–2025",
-        "lane": "timely",
-        "source_date": "2026-11-27",
-        "source_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025",
-        "publisher": "WHO Weekly Epidemiological Record",
-        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
-        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
-        "recommended_format": "Brief evidence-focused commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Major new funding announced for Gavi’s malaria vaccine programme",
-        "lane": "timely",
-        "source_date": "2026-11-27",
-        "source_url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-        "publisher": "Gavi, the Vaccine Alliance",
-        "why_it_fits": "Relevant to malaria epidemiology, intervention modelling and subnational planning.",
-        "core_angle_for_review": "How does this connect to decisions about malaria risk, intervention combinations or programme implementation?",
-        "recommended_format": "Technical commentary",
-        "estimated_effort": "medium",
-        "best_channel": "RIDA",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
       }
     ],
     "evergreen": [
-      {
-        "id": "r-packages-2026",
-        "title_or_hook": "Five R packages I kept coming back to in 2026",
-        "lane": "evergreen",
-        "why_it_fits": "Applied R programming for epidemiological analysis and simulation workflows.",
-        "core_angle_for_review": "Five packages chosen from actual repeated use, each paired with a concrete problem solved rather than a popularity ranking.",
-        "recommended_format": "Personal LinkedIn carousel; optional RIDA code note",
-        "estimated_effort": "medium",
-        "best_channel": "Personal profile",
-        "source_material": "Own reproducible R examples; confirm actual top five before writing.",
-        "status": "backlog"
-      },
       {
         "id": "stratification-targeting-tailoring",
         "title_or_hook": "Stratification, targeting and tailoring: where do they overlap?",
@@ -152,15 +98,27 @@
         "status": "backlog"
       },
       {
-        "id": "professional-lessons",
-        "title_or_hook": "Professional lessons from research and technical consulting",
+        "id": "r-packages-2026",
+        "title_or_hook": "Five R packages I kept coming back to in 2026",
         "lane": "evergreen",
-        "why_it_fits": "Draws on research and analytical work across organisational settings.",
-        "core_angle_for_review": "A generalisable lesson about quality, communication, methods or collaboration, illustrated only with public, synthetic or appropriately anonymised examples.",
-        "recommended_format": "Personal LinkedIn post or reflective blog article",
+        "why_it_fits": "Applied R programming for epidemiological analysis and simulation workflows.",
+        "core_angle_for_review": "Five packages chosen from actual repeated use, each paired with a concrete problem solved rather than a popularity ranking.",
+        "recommended_format": "Personal LinkedIn carousel; optional RIDA code note",
         "estimated_effort": "medium",
         "best_channel": "Personal profile",
-        "source_material": "Own reflections; exclude client, colleague and employer-specific incidents or confidential facts.",
+        "source_material": "Own reproducible R examples; confirm actual top five before writing.",
+        "status": "backlog"
+      },
+      {
+        "id": "turtle-logo",
+        "title_or_hook": "Why a turtle? The story behind RIDA",
+        "lane": "evergreen",
+        "why_it_fits": "Introduces the independent platform and the person behind it.",
+        "core_angle_for_review": "Explain the actual intended meaning of the logo and the development of the visual identity, without inventing symbolism.",
+        "recommended_format": "First-person LinkedIn story plus distinct RIDA platform introduction",
+        "estimated_effort": "quick",
+        "best_channel": "Both",
+        "source_material": "Own logo iterations, original branding notes and personal rationale.",
         "status": "backlog"
       }
     ]

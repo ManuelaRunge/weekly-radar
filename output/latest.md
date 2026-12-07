@@ -1,25 +1,25 @@
-# RIDA Radar – briefing (2026-12-04)
+# RIDA Radar – briefing (2026-12-07)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
 News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Upcoming events cover the next 180 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
 
 ## Priority updates – last 7 days
+- **2026-12-04** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) (WHO Disease Outbreak News)
 - **2026-12-04** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
 - **2026-12-04** [Multi-country outbreak of cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak) (WHO Weekly Epidemiological Record)
 - **2026-12-04** [Update on Chapare virus disease in the Plurinational State of Bolivia](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#chapare-update) (WHO Weekly Epidemiological Record)
 - **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
 - **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
 - **2026-12-01** [Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis](https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis) (WHO Headlines)
+- **2026-12-03** [2026 Annual Meeting Photos](https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos) (ASTMH News)
+- **2026-12-03** [DNDi thanks departing Executive Director Luis Pizarro](https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/) (DNDi)
+
+## Other updates – 8–30 days ago
 - **2026-11-27** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
 - **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
 - **2026-11-27** [Progress toward measles elimination – worldwide, 2000–2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025) (WHO Weekly Epidemiological Record)
 - **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
-- **2026-12-03** [2026 Annual Meeting Photos](https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos) (ASTMH News)
-- **2026-12-03** [DNDi thanks departing Executive Director Luis Pizarro](https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/) (DNDi)
-- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
-
-## Other updates – 8–30 days ago
 - **2026-11-26** [WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment](https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment) (WHO Headlines)
 - **2026-11-24** [Influenza A(H5N1) - United States of America](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629) (WHO Disease Outbreak News)
 - **2026-11-24** [WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba](https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba) (WHO Headlines)
@@ -43,16 +43,11 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-12** [Amid challenges, countries increase domestic investment to protect progress against tuberculosis](https://www.who.int/news/item/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis) (WHO Headlines)
 - **2026-11-10** [WHO launches “Together for Science and Health” movement to strengthen trust worldwide](https://www.who.int/news/item/10-11-2026-who-launches-together-for-science-and-health-movement-to-strengthen-trust-worldwide) (WHO Headlines)
 - **2026-11-08** [WHO invites feedback on a draft target product profile for wearable devices to measure physical activity and sedentary behaviour in population health monitoring systems](https://www.who.int/news/item/08-11-2026-who-invites-feedback-on-a-draft-target-product-profile-for-wearable-devices-to-measure-physical-activity-and-sedentary-behaviour-in-population-health-monitoring-systems) (WHO Headlines)
-- **2026-11-06** [Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625) (WHO Disease Outbreak News)
-- **2026-11-06** [Global leishmaniasis surveillance updates 2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#leishmaniasis-global-surveillance-2025) (WHO Weekly Epidemiological Record)
-- **2026-11-06** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
-- **2026-11-06** [Multi-country outbreak of cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-44#cholera-multi-country-outbreak) (WHO Weekly Epidemiological Record)
-- **2026-11-06** [Yellow fever - WHO African Region](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624) (WHO Disease Outbreak News)
-- **2026-11-04** [Global report on neglected tropical diseases 2026: mid-term evaluation of the road map implementation](https://www.who.int/publications/i/item/9789240126220) (WHO NTD)
-- **2026-11-04** [One in four adolescents worldwide reported no active days in the previous week](https://www.who.int/news/item/04-11-2026-one-in-four-adolescents-worldwide-reported-no-active-days-in-the-previous-week) (WHO Headlines)
+- **2026-11-19** [Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference](https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/) (Campaign Effectiveness resources)
+- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
+- **2026-11-24** [2026 Meeting App on the Desktop](https://www.astmh.org/blog/October-2026/ASTMH-2026-Annual-Meeting-App) (ASTMH News)
 
 ## Upcoming events – by date
-- **2026-12-04** [Panel Discussion From Data to Action: How AMMnet’s Francophone Chapters Can Support National Malaria Control Programmes](https://www.ammnet.org/seminars/from-data-to-action) (AMMnet Events)
 - **2026-12-15** [Webinar – From financing opportunities to results: What has worked and what comes next](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next) (WHO NTD)
 - **2026-12-15** [Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing) (WHO NTD)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)

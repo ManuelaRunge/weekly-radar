@@ -1,5 +1,19 @@
 [
   {
+    "id": "a8843564c0dcef31",
+    "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+    "source": "WHO Disease Outbreak News",
+    "category": "global-health",
+    "method": "who_outbreaks",
+    "first_seen": "2026-12-07",
+    "published_date": "2026-12-04",
+    "event_date": "",
+    "notes": "Publication date from WHO outbreak listing; claims require review.",
+    "verification": "unverified",
+    "editorial_status": "inbox"
+  },
+  {
     "id": "85f7103725304920",
     "title": "Namibia eliminates trachoma as a public health problem",
     "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
