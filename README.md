@@ -18,6 +18,7 @@ Updated automatically with each successful weekly or manual workflow run. The se
 
 - **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
 - **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
+- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)
 - **2026-12-08** [Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights](https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives) (Wellcome)
 - **2026-12-10** [Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award](https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/) (DNDi)
@@ -52,6 +53,7 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
 - **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
 - **2026-12-08** [Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden) (WHO Headlines)
+- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-10** [December News Roundup](https://mailchi.mp/taskforce/december-2026-news-roundup) (Campaign Effectiveness)
 - **2026-12-14** [Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative](https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/) (DNDi)
 - **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)

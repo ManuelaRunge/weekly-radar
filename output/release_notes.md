@@ -1,14 +1,14 @@
 # RIDA Radar – run notes
 
-Generated (UTC): 2026-12-14T17:37:05.432813+00:00
+Generated (UTC): 2026-12-14T17:50:55.458196+00:00
 
-Tag: `radar-20261214T173705Z-49349705041-1`
+Tag: `radar-20261214T175055Z-49352629278-1`
 
-[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/49349705041)
+[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/49352629278)
 
 ## Run summary
 
-- Eligible news from the last 7 days: **10**.
+- Eligible news from the last 7 days: **11**.
 - Eligible news from 8–30 days ago: **36**.
 - Upcoming events within 180 days: **6**.
 - Refreshed the reading inbox, public link index, editorial opportunities and ChatGPT preparation packet.
@@ -37,6 +37,7 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
 - **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
 - **2026-12-08** [Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden) (WHO Headlines)
+- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-10** [December News Roundup](https://mailchi.mp/taskforce/december-2026-news-roundup) (Campaign Effectiveness)
 - **2026-12-14** [Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative](https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/) (DNDi)
 - **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)

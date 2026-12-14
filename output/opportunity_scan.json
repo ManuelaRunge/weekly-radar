@@ -32,6 +32,20 @@
         "status": "unreviewed_discovery_lead"
       },
       {
+        "title_or_hook": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
+        "lane": "timely",
+        "source_date": "2026-12-14",
+        "source_url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
+        "publisher": "SNT Toolbox",
+        "why_it_fits": "Relevant to malaria epidemiology, intervention modelling and subnational planning.",
+        "core_angle_for_review": "How does this connect to decisions about malaria risk, intervention combinations or programme implementation?",
+        "recommended_format": "Technical commentary",
+        "estimated_effort": "medium",
+        "best_channel": "RIDA",
+        "source_material": "Original linked publication (must be read and checked before posting)",
+        "status": "unreviewed_discovery_lead"
+      },
+      {
         "title_or_hook": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
         "lane": "timely",
         "source_date": "2026-12-11",
