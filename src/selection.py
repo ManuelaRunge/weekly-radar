@@ -16,6 +16,10 @@ def parse_date(value):
 
 
 def excluded(item):
+    # This manually selected SNT Toolbox article is not a software release tracker.
+    if (item.get('method') == 'manual' and
+            item.get('url') == 'https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/'):
+        return False
     text = ' '.join(str(item.get(k, '')) for k in ('source', 'url')).lower()
     return 'malariasimulation' in text or 'openmalaria' in text
 

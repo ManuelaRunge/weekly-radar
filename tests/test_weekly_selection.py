@@ -50,6 +50,14 @@ class WeeklySelectionTests(unittest.TestCase):
         for source in ('malariasimulation releases','OpenMalaria releases'):
             self.assertIsNone(item_kind(item('release',source=source),TODAY))
 
+    def test_manual_snt_article_does_not_enable_openmalaria_tracking(self):
+        url = 'https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/'
+        article = item('Malaria planning', source='SNT Toolbox', url=url, method='manual')
+        self.assertEqual(item_kind(article, TODAY), 'last_7_days')
+        self.assertIsNone(item_kind(dict(article, method='page'), TODAY))
+        self.assertIsNone(item_kind(dict(article, url=url + 'releases/'), TODAY))
+        self.assertIsNone(item_kind(dict(article, published_date=''), TODAY))
+
     def test_packet_uses_same_rules_and_keeps_calendar(self):
         today=dt.datetime.now(dt.timezone.utc).date()
         news=[item('news'+str(n),published_date=today.isoformat()) for n in range(100)]

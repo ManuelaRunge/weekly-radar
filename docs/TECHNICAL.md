@@ -45,7 +45,7 @@ python src/publish.py
 
 Open `output/latest.md` to review the briefing and check `data/errors.json` for failed sources, even if collection exits successfully.
 
-The same rules apply to the newsletter packet (`python src/newsletter_ai.py --mode prepare`). Publication dates come from source feeds, explicit page metadata or manual entries. Undated links stay in the archive and are excluded from recent news; `first_seen` never substitutes for publication date. Historical data remains available, but malariasimulation and OpenMalaria records are excluded from briefings and newsletter packets.
+The same rules apply to the newsletter packet (`python src/newsletter_ai.py --mode prepare`). Publication dates come from source feeds, explicit page metadata or manual entries. Undated links stay in the archive and are excluded from recent news; `first_seen` never substitutes for publication date. Historical data remains available, but malariasimulation and OpenMalaria records are excluded from briefings and newsletter packets, except for the manually selected [SNT Toolbox article on the OpenMalaria emulator](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/).
 
 | File | Purpose |
 | --- | --- |
