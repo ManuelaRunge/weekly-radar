@@ -10,42 +10,56 @@ Updated automatically with each successful weekly or manual workflow run. The se
 
 <!-- LATEST-BRIEFING:START -->
 
-## Selected links (2026-12-07)
+## Selected links (2026-12-14)
 
 > Automated source-linked leads, not independently verified findings.
 
 ### This week
 
-- **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
-- **2026-12-04** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) (WHO Disease Outbreak News)
-- **2026-12-04** [Multi-country outbreak of cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak) (WHO Weekly Epidemiological Record)
-- **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
+- **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
+- **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
+- **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)
+- **2026-12-08** [Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights](https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives) (Wellcome)
+- **2026-12-10** [Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award](https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/) (DNDi)
 
 ### Also worth reading
 
+- **2026-11-27** [Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases](https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases) (WHO NTD)
 - **2026-11-24** [WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba](https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba) (WHO Headlines)
 - **2026-11-23** [Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628) (WHO Disease Outbreak News)
+- **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
 - **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
 - **2026-11-16** [Eritrea eliminates trachoma: a major public health milestone](https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone) (WHO NTD)
-- **2026-11-13** [Schistosomiasis and soil-transmitted helminthiases: progress report, 2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#sth-schistosomiasis-and-soil-transmitted-helminthiases-progress-report-2025) (WHO Weekly Epidemiological Record)
-- **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
 
 ### Upcoming events
 
 - **2026-12-15** [Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing) (WHO NTD)
+- **2027-01-05** [Host genetic variants and the incidence of clinical malaria among infected individuals in areas with and without a history of indoor residual spraying in eastern Uganda](https://www.ammnet.org/seminars/host-genetic-variants-and-the-incidence-of-clinical-malaria-among-infected-individuals-in-areas-with-and-without-a-history-of-indoor-residual-spraying-in-eastern-uganda) (AMMnet Events)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)
 - **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
 
 <details>
 <summary>Full source-linked briefing</summary>
 
-### RIDA Radar – briefing (2026-12-07)
+### RIDA Radar – briefing (2026-12-14)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
 News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Upcoming events cover the next 180 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
 
 #### Priority updates – last 7 days
+- **2026-12-11** [High-income countries spend over 300 times more on health per person than low-income countries – new WHO report](https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report) (WHO Headlines)
+- **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
+- **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
+- **2026-12-08** [Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden) (WHO Headlines)
+- **2026-12-10** [December News Roundup](https://mailchi.mp/taskforce/december-2026-news-roundup) (Campaign Effectiveness)
+- **2026-12-14** [Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative](https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/) (DNDi)
+- **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)
+- **2026-12-11** [Novo Nordisk Foundation supports DNDi contributions to pandemic preparedness to advance therapeutics R&D](https://dndi.org/press-releases/2026/novo-nordisk-foundation-supports-dndi-contributions-to-pandemic-preparedness-to-advance-therapeutics-rd/) (DNDi)
+- **2026-12-10** [Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award](https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/) (DNDi)
+- **2026-12-08** [Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights](https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives) (Wellcome)
+
+#### Other updates – 8–30 days ago
 - **2026-12-04** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632) (WHO Disease Outbreak News)
 - **2026-12-04** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
 - **2026-12-04** [Multi-country outbreak of cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak) (WHO Weekly Epidemiological Record)
@@ -53,13 +67,10 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
 - **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
 - **2026-12-01** [Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis](https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis) (WHO Headlines)
-- **2026-12-03** [2026 Annual Meeting Photos](https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos) (ASTMH News)
-- **2026-12-03** [DNDi thanks departing Executive Director Luis Pizarro](https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/) (DNDi)
-
-#### Other updates – 8–30 days ago
 - **2026-11-27** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
 - **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
 - **2026-11-27** [Progress toward measles elimination – worldwide, 2000–2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025) (WHO Weekly Epidemiological Record)
+- **2026-11-27** [Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases](https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases) (WHO NTD)
 - **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
 - **2026-11-26** [WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment](https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment) (WHO Headlines)
 - **2026-11-24** [Influenza A(H5N1) - United States of America](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629) (WHO Disease Outbreak News)
@@ -76,28 +87,21 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-16** [More countries have antimicrobial resistance plans but patients still lack testing and treatment](https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment) (WHO Headlines)
 - **2026-11-15** [In memoriam: Professor Fred Newton Binka (1953−2026)](https://www.who.int/news/item/15-11-2026-in-memoriam--professor-fred-newton-binka-(1953-2026)) (WHO Global Malaria Programme)
 - **2026-11-14** [WHO issues first guidelines on type 1 diabetes for adults](https://www.who.int/news/item/14-11-2026-who-issues-first-guidelines-on-type-1-diabetes-for-adults) (WHO Headlines)
-- **2026-11-13** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
-- **2026-11-13** [Member States reiterate commitment to finalize Pandemic Agreement PABS Annex by May 2027](https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027) (WHO Headlines)
-- **2026-11-13** [Middle East respiratory syndrome (MERS) – Qatar](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626) (WHO Disease Outbreak News)
-- **2026-11-13** [Schistosomiasis and soil-transmitted helminthiases: progress report, 2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#sth-schistosomiasis-and-soil-transmitted-helminthiases-progress-report-2025) (WHO Weekly Epidemiological Record)
-- **2026-11-13** [Statement of the Forty-sixth Meeting of the Polio IHR Emergency Committee](https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee) (WHO Headlines)
-- **2026-11-12** [Amid challenges, countries increase domestic investment to protect progress against tuberculosis](https://www.who.int/news/item/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis) (WHO Headlines)
-- **2026-11-10** [WHO launches “Together for Science and Health” movement to strengthen trust worldwide](https://www.who.int/news/item/10-11-2026-who-launches-together-for-science-and-health-movement-to-strengthen-trust-worldwide) (WHO Headlines)
-- **2026-11-08** [WHO invites feedback on a draft target product profile for wearable devices to measure physical activity and sedentary behaviour in population health monitoring systems](https://www.who.int/news/item/08-11-2026-who-invites-feedback-on-a-draft-target-product-profile-for-wearable-devices-to-measure-physical-activity-and-sedentary-behaviour-in-population-health-monitoring-systems) (WHO Headlines)
 - **2026-11-19** [Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference](https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/) (Campaign Effectiveness resources)
-- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
-- **2026-11-24** [2026 Meeting App on the Desktop](https://www.astmh.org/blog/October-2026/ASTMH-2026-Annual-Meeting-App) (ASTMH News)
+- **2026-12-03** [2026 Annual Meeting Photos](https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos) (ASTMH News)
+- **2026-12-03** [DNDi thanks departing Executive Director Luis Pizarro](https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/) (DNDi)
 
 #### Upcoming events – by date
 - **2026-12-15** [Webinar – From financing opportunities to results: What has worked and what comes next](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next) (WHO NTD)
 - **2026-12-15** [Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing) (WHO NTD)
+- **2027-01-05** [Host genetic variants and the incidence of clinical malaria among infected individuals in areas with and without a history of indoor residual spraying in eastern Uganda](https://www.ammnet.org/seminars/host-genetic-variants-and-the-incidence-of-clinical-malaria-among-infected-individuals-in-areas-with-and-without-a-history-of-indoor-residual-spraying-in-eastern-uganda) (AMMnet Events)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)
 - **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
 - **2027-04-26** [Join AMMnet in Kigali for the 2027 AMMnet Annual Meeting!](https://www.ammnet.org/meetings/2027-ammnet-rwanda-meeting) (AMMnet Events)
 
 </details>
 
-Collection status: **5 source error(s)**. See [source report](data/errors.json).
+Collection status: **4 source error(s)**. See [source report](data/errors.json).
 
 <!-- LATEST-BRIEFING:END -->
 

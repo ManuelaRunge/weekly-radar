@@ -1,8 +1,148 @@
 {
-  "generated_utc": "2026-12-07T19:10:38.493607+00:00",
+  "generated_utc": "2026-12-14T17:37:05.323145+00:00",
   "status": "UNVERIFIED_DISCOVERY_LEADS",
   "instructions": "News is limited to the last 30 days; lead with the last 7 days and prioritize WHO global disease news over MalVax within each period. Sort upcoming events by event date. Include malaria subnational tailoring (SNT) and Campaign Effectiveness. Exclude malariasimulation and OpenMalaria tracking. Use en dashes, never em dashes; put the publisher in parentheses after each entry's original link. Use only verifiable details; do not invent dates or content. Read source pages when accessible.",
   "items": [
+    {
+      "title": "High-income countries spend over 300 times more on health per person than low-income countries – new WHO report",
+      "url": "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+      "source": "WHO Headlines",
+      "category": "global-health",
+      "published_date": "2026-12-11",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "page",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Malaria gains under pressure as disease changes and progress slows",
+      "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+      "source": "WHO Global Malaria Programme",
+      "category": "malaria",
+      "published_date": "2026-12-09",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "page",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "World malaria report 2026",
+      "url": "https://www.who.int/publications/i/item/9789240127111",
+      "source": "WHO Global Malaria Programme",
+      "category": "malaria",
+      "published_date": "2026-12-09",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "page",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden",
+      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "source": "WHO Headlines",
+      "category": "global-health",
+      "published_date": "2026-12-08",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "page",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "December News Roundup",
+      "url": "https://mailchi.mp/taskforce/december-2026-news-roundup",
+      "source": "Campaign Effectiveness",
+      "category": "campaigns",
+      "published_date": "2026-12-10",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "Source feed date: Thu, 10 Dec 2026 18:59:29 +0000; original WHO URL date takes precedence when present; claims require review. ",
+      "verification": "unverified",
+      "method": "feed",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative",
+      "url": "https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/",
+      "source": "DNDi",
+      "category": "ntds",
+      "published_date": "2026-12-14",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "cards",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
+      "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+      "source": "Gavi, the Vaccine Alliance",
+      "category": "health-financing",
+      "published_date": "2026-12-11",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "Board approves Gavi’s largest-ever First Response Fund investment, committing a total of US$ 100 million to support the on-going Ebola outbreak response – including approval for an exceptional investment of US$ 10 million in diagnostics.",
+      "verification": "unverified",
+      "method": "cards",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Novo Nordisk Foundation supports DNDi contributions to pandemic preparedness to advance therapeutics R&D",
+      "url": "https://dndi.org/press-releases/2026/novo-nordisk-foundation-supports-dndi-contributions-to-pandemic-preparedness-to-advance-therapeutics-rd/",
+      "source": "DNDi",
+      "category": "ntds",
+      "published_date": "2026-12-11",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "cards",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award",
+      "url": "https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/",
+      "source": "DNDi",
+      "category": "ntds",
+      "published_date": "2026-12-10",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "cards",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
+    {
+      "title": "Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights",
+      "url": "https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives",
+      "source": "Wellcome",
+      "category": "health-financing",
+      "published_date": "2026-12-08",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "cards",
+      "editorial_status": "inbox",
+      "recency_group": "last_7_days"
+    },
     {
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
@@ -15,7 +155,7 @@
       "verification": "unverified",
       "method": "who_outbreaks",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Highlighted signals and events",
@@ -29,7 +169,7 @@
       "verification": "unverified",
       "method": "who_wer",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Multi-country outbreak of cholera",
@@ -43,7 +183,7 @@
       "verification": "unverified",
       "method": "who_wer",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Update on Chapare virus disease in the Plurinational State of Bolivia",
@@ -57,7 +197,7 @@
       "verification": "unverified",
       "method": "who_wer",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
@@ -71,7 +211,7 @@
       "verification": "unverified",
       "method": "who_outbreaks",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Namibia eliminates trachoma as a public health problem",
@@ -85,7 +225,7 @@
       "verification": "unverified",
       "method": "page",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis",
@@ -99,35 +239,7 @@
       "verification": "unverified",
       "method": "page",
       "editorial_status": "inbox",
-      "recency_group": "last_7_days"
-    },
-    {
-      "title": "2026 Annual Meeting Photos",
-      "url": "https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos",
-      "source": "ASTMH News",
-      "category": "global-health",
-      "published_date": "2026-12-03",
-      "event_date": "",
-      "first_seen": "2026-12-04",
-      "notes": "",
-      "verification": "unverified",
-      "method": "cards",
-      "editorial_status": "inbox",
-      "recency_group": "last_7_days"
-    },
-    {
-      "title": "DNDi thanks departing Executive Director Luis Pizarro",
-      "url": "https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/",
-      "source": "DNDi",
-      "category": "ntds",
-      "published_date": "2026-12-03",
-      "event_date": "",
-      "first_seen": "2026-12-04",
-      "notes": "",
-      "verification": "unverified",
-      "method": "cards",
-      "editorial_status": "inbox",
-      "recency_group": "last_7_days"
+      "recency_group": "last_30_days"
     },
     {
       "title": "Highlighted signals and events",
@@ -168,6 +280,20 @@
       "notes": "Original WER HTML article; publication date from issue metadata. Claims require review.",
       "verification": "unverified",
       "method": "who_wer",
+      "editorial_status": "inbox",
+      "recency_group": "last_30_days"
+    },
+    {
+      "title": "Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases",
+      "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases",
+      "source": "WHO NTD",
+      "category": "ntds",
+      "published_date": "2026-11-27",
+      "event_date": "",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "page",
       "editorial_status": "inbox",
       "recency_group": "last_30_days"
     },
@@ -396,118 +522,6 @@
       "recency_group": "last_30_days"
     },
     {
-      "title": "Highlighted signals and events",
-      "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#signals-highlighted-signals-and-events",
-      "source": "WHO Weekly Epidemiological Record",
-      "category": "global-health",
-      "published_date": "2026-11-13",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "Original WER HTML article; publication date from issue metadata. Claims require review.",
-      "verification": "unverified",
-      "method": "who_wer",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "Member States reiterate commitment to finalize Pandemic Agreement PABS Annex by May 2027",
-      "url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
-      "source": "WHO Headlines",
-      "category": "global-health",
-      "published_date": "2026-11-13",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "",
-      "verification": "unverified",
-      "method": "page",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "Middle East respiratory syndrome (MERS) – Qatar",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626",
-      "source": "WHO Disease Outbreak News",
-      "category": "global-health",
-      "published_date": "2026-11-13",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "Publication date from WHO outbreak listing; claims require review.",
-      "verification": "unverified",
-      "method": "who_outbreaks",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "Schistosomiasis and soil-transmitted helminthiases: progress report, 2025",
-      "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-45#sth-schistosomiasis-and-soil-transmitted-helminthiases-progress-report-2025",
-      "source": "WHO Weekly Epidemiological Record",
-      "category": "global-health",
-      "published_date": "2026-11-13",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "Original WER HTML article; publication date from issue metadata. Claims require review.",
-      "verification": "unverified",
-      "method": "who_wer",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "Statement of the Forty-sixth Meeting of the Polio IHR Emergency Committee",
-      "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-      "source": "WHO Headlines",
-      "category": "global-health",
-      "published_date": "2026-11-13",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "",
-      "verification": "unverified",
-      "method": "page",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "Amid challenges, countries increase domestic investment to protect progress against tuberculosis",
-      "url": "https://www.who.int/news/item/12-11-2026-amid-challenges-countries-increase-domestic-investment-to-protect-progress-against-tuberculosis",
-      "source": "WHO Headlines",
-      "category": "global-health",
-      "published_date": "2026-11-12",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "",
-      "verification": "unverified",
-      "method": "page",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "WHO launches “Together for Science and Health” movement to strengthen trust worldwide",
-      "url": "https://www.who.int/news/item/10-11-2026-who-launches-together-for-science-and-health-movement-to-strengthen-trust-worldwide",
-      "source": "WHO Headlines",
-      "category": "global-health",
-      "published_date": "2026-11-10",
-      "event_date": "",
-      "first_seen": "2026-11-16",
-      "notes": "",
-      "verification": "unverified",
-      "method": "page",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
-      "title": "WHO invites feedback on a draft target product profile for wearable devices to measure physical activity and sedentary behaviour in population health monitoring systems",
-      "url": "https://www.who.int/news/item/08-11-2026-who-invites-feedback-on-a-draft-target-product-profile-for-wearable-devices-to-measure-physical-activity-and-sedentary-behaviour-in-population-health-monitoring-systems",
-      "source": "WHO Headlines",
-      "category": "global-health",
-      "published_date": "2026-11-08",
-      "event_date": "",
-      "first_seen": "2026-11-09",
-      "notes": "",
-      "verification": "unverified",
-      "method": "page",
-      "editorial_status": "inbox",
-      "recency_group": "last_30_days"
-    },
-    {
       "title": "Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference",
       "url": "https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/",
       "source": "Campaign Effectiveness resources",
@@ -522,27 +536,27 @@
       "recency_group": "last_30_days"
     },
     {
-      "title": "Major new funding announced for Gavi’s malaria vaccine programme",
-      "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-      "source": "Gavi, the Vaccine Alliance",
-      "category": "health-financing",
-      "published_date": "2026-11-27",
+      "title": "2026 Annual Meeting Photos",
+      "url": "https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos",
+      "source": "ASTMH News",
+      "category": "global-health",
+      "published_date": "2026-12-03",
       "event_date": "",
-      "first_seen": "2026-11-29",
-      "notes": "Investment of up to US$ 214 million by GiveWell will help Gavi protect more children against one of the world’s deadliest diseases.",
+      "first_seen": "2026-12-04",
+      "notes": "",
       "verification": "unverified",
       "method": "cards",
       "editorial_status": "inbox",
       "recency_group": "last_30_days"
     },
     {
-      "title": "2026 Meeting App on the Desktop",
-      "url": "https://www.astmh.org/blog/October-2026/ASTMH-2026-Annual-Meeting-App",
-      "source": "ASTMH News",
-      "category": "global-health",
-      "published_date": "2026-11-24",
+      "title": "DNDi thanks departing Executive Director Luis Pizarro",
+      "url": "https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/",
+      "source": "DNDi",
+      "category": "ntds",
+      "published_date": "2026-12-03",
       "event_date": "",
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-12-04",
       "notes": "",
       "verification": "unverified",
       "method": "cards",
@@ -574,6 +588,20 @@
       "notes": "",
       "verification": "unverified",
       "method": "page",
+      "editorial_status": "inbox",
+      "recency_group": "event"
+    },
+    {
+      "title": "Host genetic variants and the incidence of clinical malaria among infected individuals in areas with and without a history of indoor residual spraying in eastern Uganda",
+      "url": "https://www.ammnet.org/seminars/host-genetic-variants-and-the-incidence-of-clinical-malaria-among-infected-individuals-in-areas-with-and-without-a-history-of-indoor-residual-spraying-in-eastern-uganda",
+      "source": "AMMnet Events",
+      "category": "events",
+      "published_date": "",
+      "event_date": "2027-01-05",
+      "first_seen": "2026-12-14",
+      "notes": "",
+      "verification": "unverified",
+      "method": "cards",
       "editorial_status": "inbox",
       "recency_group": "event"
     },
