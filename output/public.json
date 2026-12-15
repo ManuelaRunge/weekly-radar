@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -36,6 +36,13 @@
           "date": "2026-12-11",
           "publisher": "Gavi, the Vaccine Alliance",
           "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Turning clinical evidence into mental health access for millions",
+          "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
+          "date": "2026-12-14",
+          "publisher": "Wellcome",
+          "topic": "Policy & implementation"
         },
         {
           "title": "Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights",
