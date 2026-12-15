@@ -23,6 +23,12 @@ Reader-facing output uses en dashes and places each source/publisher in parenthe
 
 Additional financing sources are [the Global Fund's latest feed](https://www.theglobalfund.org/data/rss-feeds/latest/), [Gavi press releases](https://www.gavi.org/news-insights/media-room/press-releases), [World Bank health news](https://www.worldbank.org/en/topic/health/news), [Gates Foundation's media centre](https://www.gatesfoundation.org/ideas/media-center), and [Wellcome articles](https://wellcome.org/insights/articles). Financing keyword groups screen titles and available source summaries; Gates and World Bank additionally require a health-related match. Gates and World Bank's public listing APIs are discovered from their news pages rather than hardcoding changing listing IDs. These items share the existing 30-day news window and seven-day prominence, with no separate briefing section. Missing dates are never replaced by discovery dates. The GFF newsroom currently blocks automated requests and is not enabled.
 
+## SNT Toolbox and Bluesquare
+
+The weekly scanner reads the [SNT Toolbox RSS feed](https://www.snt-toolbox.org/feed/) and the latest 30 [Bluesquare blog](https://www.bluesquarehub.com/blog/) posts through the public WordPress API. It uses the RSS publication date and WordPress UTC publication date. Empty RSS feeds and WordPress responses without dated posts are reported as collection errors. The same URL retains any manual metadata and appears once.
+
+Articles from these publishers can mention OpenMalaria or a product name without a disease keyword. The usual date windows, editorial exclusions, WHO priority and public section limits still apply.
+
 ## Conference monitoring
 
 MIM Society, ASTMH, ECTMIH/FESTMIH, RSTMH and the EPIDEMICS infectious disease dynamics conference are monitored alongside the research networks. ASTMH uses dated homepage news/event cards and the next annual meeting from its archive; its empty client-rendered news/event listing pages are avoided. RSTMH currently returns HTTP 403 to automated requests: its configured pages will be retried weekly and failures reported in `data/errors.json`.
@@ -45,7 +51,7 @@ python src/publish.py
 
 Open `output/latest.md` to review the briefing and check `data/errors.json` for failed sources, even if collection exits successfully.
 
-The same rules apply to the newsletter packet (`python src/newsletter_ai.py --mode prepare`). Publication dates come from source feeds, explicit page metadata or manual entries. Undated links stay in the archive and are excluded from recent news; `first_seen` never substitutes for publication date. Historical data remains available, but malariasimulation and OpenMalaria records are excluded from briefings and newsletter packets, except for the manually selected [SNT Toolbox article on the OpenMalaria emulator](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/).
+The same rules apply to the newsletter packet (`python src/newsletter_ai.py --mode prepare`). Publication dates come from source feeds, explicit page metadata or manual entries. Undated links stay in the archive and are excluded from recent news; `first_seen` never substitutes for publication date. Historical data remains available, but malariasimulation and OpenMalaria release trackers remain excluded. The [manually selected SNT Toolbox article](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) retains its original date.
 
 | File | Purpose |
 | --- | --- |

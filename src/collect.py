@@ -206,6 +206,28 @@ def parse_astmh_meetings(html, source):
                    source['url'],source['name'],'events','astmh_meetings',event_date=date)]
 
 
+def parse_wordpress_posts(posts, source):
+    """Read the original UTC publication time, never the last edit time."""
+    if not isinstance(posts, list):
+        raise ValueError('Expected a list of WordPress posts')
+    results = []
+    host = urlsplit(source['url']).netloc
+    for post in posts:
+        link = post.get('link', '')
+        url = urlsplit(link)
+        if url.scheme != 'https' or url.netloc != host:
+            continue
+        title = BeautifulSoup(post.get('title', {}).get('rendered', ''), 'html.parser').get_text(' ', strip=True)
+        if not title:
+            continue
+        date = parse_date((post.get('date_gmt') or '')[:10])
+        results.append(record(title, link, source['name'], source['category'], 'wordpress',
+                              published_date=date.isoformat() if date else ''))
+    if not any(item['published_date'] for item in results):
+        raise ValueError('No dated WordPress posts found; check source response')
+    return results
+
+
 def _collect_source(s):
     if s['method']=='gates_news':return gates_news(s,HEADERS,record,date_from_text)
     if s['method']=='worldbank_news':return worldbank_news(s,HEADERS,record,date_from_text)
@@ -216,6 +238,7 @@ def _collect_source(s):
     r.raise_for_status()
     if s['method']=='astmh_meetings':return parse_astmh_meetings(r.text,s)
     if s['method']=='cards':return parse_cards(r.text,s)
+    if s['method']=='wordpress':return parse_wordpress_posts(r.json(),s)
     results=[]
     if s['method']=='feed':
         parsed=feedparser.parse(r.content)

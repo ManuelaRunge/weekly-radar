@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from formatting import display_text
-from selection import select_items, source_rank
+from selection import is_development_post, select_items, source_rank
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -91,6 +91,8 @@ def topic_label(title: str, category: str = "") -> str:
         return "Modelling & methods"
     if re.search(r"policy|financing|funding|strategy|implementation", text, re.I):
         return "Policy & implementation"
+    if category == "digital-health":
+        return "Digital health tools & systems"
     return "Infectious disease research"
 
 
@@ -99,9 +101,11 @@ def topic_score(item: dict) -> int:
     if not title or len(title) > 210 or JUNK.search(title):
         return 0
     financing = item.get("category") == "health-financing"
-    if not (TOPIC.search(title) or GENERAL.search(title) or financing):
+    # Specialist headlines may only name a product such as IASO or OpenHEXA.
+    relevant = TOPIC.search(title) or financing or is_development_post(item)
+    if not (relevant or GENERAL.search(title)):
         return 0
-    score = 6 if TOPIC.search(title) or financing else 2
+    score = 6 if relevant else 2
     if STRONG.search(title):
         score += 3
     if METHODS.search(title):

@@ -15,13 +15,22 @@ def parse_date(value):
         return None
 
 
+def is_development_post(item):
+    # Limit publisher-specific rules to articles on the original site.
+    publisher = (item.get('source'), item.get('method'))
+    url = item.get('url') or ''
+    return ((publisher == ('SNT Toolbox', 'feed') and url.startswith('https://www.snt-toolbox.org/'))
+            or (publisher == ('Bluesquare', 'wordpress') and url.startswith('https://www.bluesquarehub.com/')))
+
+
 def excluded(item):
-    # This manually selected SNT Toolbox article is not a software release tracker.
-    if (item.get('method') == 'manual' and
-            item.get('url') == 'https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/'):
-        return False
     text = ' '.join(str(item.get(k, '')) for k in ('source', 'url')).lower()
-    return 'malariasimulation' in text or 'openmalaria' in text
+    if 'malariasimulation' in text:
+        return True
+    # Publisher articles may mention OpenMalaria without being release trackers.
+    manual_article = (item.get('method') == 'manual' and
+                      item.get('url') == 'https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/')
+    return 'openmalaria' in text and not (manual_article or is_development_post(item))
 
 
 def source_rank(item):
