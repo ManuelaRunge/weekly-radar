@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-18",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -8,6 +8,83 @@
       "id": "this_week",
       "title": "This week",
       "description": "Source items published within the last seven days",
+      "items": [
+        {
+          "title": "Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases",
+          "url": "https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases",
+          "date": "2026-12-18",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "date": "2026-12-16",
+          "publisher": "WHO Global Malaria Programme",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "WHO Global chikungunya surveillance",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-49#chikungunya-surveillance",
+          "date": "2026-12-11",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+          "date": "2026-12-18",
+          "publisher": "WHO Disease Outbreak News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Yellow fever - WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
+          "date": "2026-12-18",
+          "publisher": "WHO Disease Outbreak News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+          "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+          "date": "2026-12-17",
+          "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
+          "url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
+          "date": "2026-12-14",
+          "publisher": "SNT Toolbox",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
+          "url": "https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/",
+          "date": "2026-12-17",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
+          "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+          "date": "2026-12-11",
+          "publisher": "Gavi, the Vaccine Alliance",
+          "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Turning clinical evidence into mental health access for millions",
+          "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
+          "date": "2026-12-14",
+          "publisher": "Wellcome",
+          "topic": "Policy & implementation"
+        }
+      ]
+    },
+    {
+      "id": "previous_week",
+      "title": "Also worth reading",
+      "description": "Source items dated 8–30 days ago",
       "items": [
         {
           "title": "World malaria report 2026",
@@ -23,48 +100,6 @@
           "publisher": "WHO Global Malaria Programme",
           "topic": "Malaria & subnational planning"
         },
-        {
-          "title": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
-          "url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
-          "date": "2026-12-14",
-          "publisher": "SNT Toolbox",
-          "topic": "Malaria & subnational planning"
-        },
-        {
-          "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
-          "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
-          "date": "2026-12-11",
-          "publisher": "Gavi, the Vaccine Alliance",
-          "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Turning clinical evidence into mental health access for millions",
-          "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
-          "date": "2026-12-14",
-          "publisher": "Wellcome",
-          "topic": "Policy & implementation"
-        },
-        {
-          "title": "Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights",
-          "url": "https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives",
-          "date": "2026-12-08",
-          "publisher": "Wellcome",
-          "topic": "Policy & implementation"
-        },
-        {
-          "title": "Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award",
-          "url": "https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/",
-          "date": "2026-12-10",
-          "publisher": "DNDi",
-          "topic": "Neglected tropical diseases"
-        }
-      ]
-    },
-    {
-      "id": "previous_week",
-      "title": "Also worth reading",
-      "description": "Source items dated 8–30 days ago",
-      "items": [
         {
           "title": "Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases",
           "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases",
@@ -92,20 +127,6 @@
           "date": "2026-12-02",
           "publisher": "WHO NTD",
           "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-          "date": "2026-11-27",
-          "publisher": "WHO Headlines",
-          "topic": "Infectious disease research"
-        },
-        {
-          "title": "Eritrea eliminates trachoma: a major public health milestone",
-          "url": "https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone",
-          "date": "2026-11-16",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
         }
       ]
     },
@@ -114,13 +135,6 @@
       "title": "Upcoming events",
       "description": "Events with recorded dates in the next 180 days",
       "items": [
-        {
-          "title": "Webinar – Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
-          "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing",
-          "date": "2026-12-15",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
         {
           "title": "Host genetic variants and the incidence of clinical malaria among infected individuals in areas with and without a history of indoor residual spraying in eastern Uganda",
           "url": "https://www.ammnet.org/seminars/host-genetic-variants-and-the-incidence-of-clinical-malaria-among-infected-individuals-in-areas-with-and-without-a-history-of-indoor-residual-spraying-in-eastern-uganda",
