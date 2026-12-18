@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
@@ -54,6 +54,20 @@
         "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
         "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
         "recommended_format": "Brief evidence-focused commentary",
+        "estimated_effort": "quick",
+        "best_channel": "Personal profile",
+        "source_material": "Original linked publication (must be read and checked before posting)",
+        "status": "unreviewed_discovery_lead"
+      },
+      {
+        "title_or_hook": "Turning clinical evidence into mental health access for millions",
+        "lane": "timely",
+        "source_date": "2026-12-14",
+        "source_url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
+        "publisher": "Wellcome",
+        "why_it_fits": "Interest in evidence-to-policy and global health planning.",
+        "core_angle_for_review": "Which steps separate the published evidence from decisions in national programmes?",
+        "recommended_format": "Short professional commentary",
         "estimated_effort": "quick",
         "best_channel": "Personal profile",
         "source_material": "Original linked publication (must be read and checked before posting)",

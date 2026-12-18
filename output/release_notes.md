@@ -1,15 +1,15 @@
 # RIDA Radar – run notes
 
-Generated (UTC): 2026-12-14T17:50:55.458196+00:00
+Generated (UTC): 2026-12-15T01:31:03.194614+00:00
 
-Tag: `radar-20261214T175055Z-49352629278-1`
+Tag: `radar-20261215T013103Z-49438811646-1`
 
-[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/49352629278)
+[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/49438811646)
 
 ## Run summary
 
-- Eligible news from the last 7 days: **11**.
-- Eligible news from 8–30 days ago: **36**.
+- Eligible news from the last 7 days: **13**.
+- Eligible news from 8–30 days ago: **35**.
 - Upcoming events within 180 days: **6**.
 - Refreshed the reading inbox, public link index, editorial opportunities and ChatGPT preparation packet.
 - WHO leads within each news period; events are chronological.
@@ -26,7 +26,7 @@ Completed with **4 source error(s)**; coverage is incomplete.
 
 ## Briefing
 
-# RIDA Radar – briefing (2026-12-14)
+# RIDA Radar – briefing (2026-12-15)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
@@ -37,9 +37,11 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-09** [Malaria gains under pressure as disease changes and progress slows](https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows) (WHO Global Malaria Programme)
 - **2026-12-09** [World malaria report 2026](https://www.who.int/publications/i/item/9789240127111) (WHO Global Malaria Programme)
 - **2026-12-08** [Water, sanitation and hygiene improvements saved 3.8 million lives since 2000, yet the most vulnerable continue to bear the greatest burden](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden) (WHO Headlines)
+- **2026-12-14** [Integrated Digitization of Health Campaigns: Results and Lessons from Four Countries](https://campaigneffectiveness.org/integrated-digitization-of-health-campaigns-results-and-lessons-from-four-countries/) (Campaign Effectiveness)
 - **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-10** [December News Roundup](https://mailchi.mp/taskforce/december-2026-news-roundup) (Campaign Effectiveness)
 - **2026-12-14** [Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative](https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/) (DNDi)
+- **2026-12-14** [Turning clinical evidence into mental health access for millions](https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions) (Wellcome)
 - **2026-12-11** [Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing](https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health) (Gavi, the Vaccine Alliance)
 - **2026-12-11** [Novo Nordisk Foundation supports DNDi contributions to pandemic preparedness to advance therapeutics R&D](https://dndi.org/press-releases/2026/novo-nordisk-foundation-supports-dndi-contributions-to-pandemic-preparedness-to-advance-therapeutics-rd/) (DNDi)
 - **2026-12-10** [Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award](https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/) (DNDi)
@@ -72,10 +74,10 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-16** [Eritrea eliminates trachoma: a major public health milestone](https://www.who.int/news/item/16-11-2026-eritrea-eliminates-trachoma-a-major-public-health-milestone) (WHO NTD)
 - **2026-11-16** [More countries have antimicrobial resistance plans but patients still lack testing and treatment](https://www.who.int/news/item/16-11-2026-more-countries-have-antimicrobial-resistance-plans-but-patients-still-lack-testing-and-treatment) (WHO Headlines)
 - **2026-11-15** [In memoriam: Professor Fred Newton Binka (1953−2026)](https://www.who.int/news/item/15-11-2026-in-memoriam--professor-fred-newton-binka-(1953-2026)) (WHO Global Malaria Programme)
-- **2026-11-14** [WHO issues first guidelines on type 1 diabetes for adults](https://www.who.int/news/item/14-11-2026-who-issues-first-guidelines-on-type-1-diabetes-for-adults) (WHO Headlines)
 - **2026-11-19** [Making Integration Work: Health Campaign Effectiveness at the 2026 NNN Conference](https://campaigneffectiveness.org/making-integration-work-health-campaign-effectiveness-at-the-2026-nnn-conference/) (Campaign Effectiveness resources)
 - **2026-12-03** [2026 Annual Meeting Photos](https://www.astmh.org/blog/December-2026/2026-Annual-Meeting-Photos) (ASTMH News)
 - **2026-12-03** [DNDi thanks departing Executive Director Luis Pizarro](https://dndi.org/press-releases/2026/dndi-thanks-departing-executive-director-luis-pizarro/) (DNDi)
+- **2026-11-27** [Major new funding announced for Gavi’s malaria vaccine programme](https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme) (Gavi, the Vaccine Alliance)
 
 ## Upcoming events – by date
 - **2026-12-15** [Webinar – From financing opportunities to results: What has worked and what comes next](https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next) (WHO NTD)
