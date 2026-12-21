@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-21",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -24,10 +24,10 @@
           "topic": "Malaria & subnational planning"
         },
         {
-          "title": "WHO Global chikungunya surveillance",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-49#chikungunya-surveillance",
-          "date": "2026-12-11",
-          "publisher": "WHO Weekly Epidemiological Record",
+          "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+          "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+          "date": "2026-12-20",
+          "publisher": "WHO Headlines",
           "topic": "Infectious disease research"
         },
         {
@@ -36,6 +36,13 @@
           "date": "2026-12-18",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
+        },
+        {
+          "title": "Meeting of the Strategic Advisory Group of Experts on Immunization, October 2026: conclusions and recommendations",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#sage-october-2026-heading",
+          "date": "2026-12-18",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Vaccines & immunisation"
         },
         {
           "title": "Yellow fever - WHO African Region",
@@ -66,13 +73,6 @@
           "topic": "Neglected tropical diseases"
         },
         {
-          "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
-          "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
-          "date": "2026-12-11",
-          "publisher": "Gavi, the Vaccine Alliance",
-          "topic": "Vaccines & immunisation"
-        },
-        {
           "title": "Turning clinical evidence into mental health access for millions",
           "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
           "date": "2026-12-14",
@@ -92,6 +92,13 @@
           "date": "2026-12-09",
           "publisher": "WHO Global Malaria Programme",
           "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "WHO Global chikungunya surveillance",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-49#chikungunya-surveillance",
+          "date": "2026-12-11",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
         },
         {
           "title": "Malaria gains under pressure as disease changes and progress slows",
@@ -120,13 +127,6 @@
           "date": "2026-11-23",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Namibia eliminates trachoma as a public health problem",
-          "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-          "date": "2026-12-02",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
         }
       ]
     },

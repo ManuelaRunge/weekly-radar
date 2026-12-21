@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-21",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
@@ -32,11 +32,11 @@
         "status": "unreviewed_discovery_lead"
       },
       {
-        "title_or_hook": "WHO Global chikungunya surveillance",
+        "title_or_hook": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
         "lane": "timely",
-        "source_date": "2026-12-11",
-        "source_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-49#chikungunya-surveillance",
-        "publisher": "WHO Weekly Epidemiological Record",
+        "source_date": "2026-12-20",
+        "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+        "publisher": "WHO Headlines",
         "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
         "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
         "recommended_format": "Source-linked research commentary",
@@ -54,6 +54,20 @@
         "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
         "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
         "recommended_format": "Source-linked research commentary",
+        "estimated_effort": "quick",
+        "best_channel": "Personal profile",
+        "source_material": "Original linked publication (must be read and checked before posting)",
+        "status": "unreviewed_discovery_lead"
+      },
+      {
+        "title_or_hook": "Meeting of the Strategic Advisory Group of Experts on Immunization, October 2026: conclusions and recommendations",
+        "lane": "timely",
+        "source_date": "2026-12-18",
+        "source_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#sage-october-2026-heading",
+        "publisher": "WHO Weekly Epidemiological Record",
+        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
+        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
+        "recommended_format": "Brief evidence-focused commentary",
         "estimated_effort": "quick",
         "best_channel": "Personal profile",
         "source_material": "Original linked publication (must be read and checked before posting)",
@@ -86,35 +100,9 @@
         "best_channel": "Personal profile",
         "source_material": "Original linked publication (must be read and checked before posting)",
         "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
-        "lane": "timely",
-        "source_date": "2026-12-14",
-        "source_url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
-        "publisher": "SNT Toolbox",
-        "why_it_fits": "Relevant to malaria epidemiology, intervention modelling and subnational planning.",
-        "core_angle_for_review": "How does this connect to decisions about malaria risk, intervention combinations or programme implementation?",
-        "recommended_format": "Technical commentary",
-        "estimated_effort": "medium",
-        "best_channel": "RIDA",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
       }
     ],
     "evergreen": [
-      {
-        "id": "who-snt-process",
-        "title_or_hook": "What does the WHO subnational tailoring approach for malaria involve?",
-        "lane": "evergreen",
-        "why_it_fits": "Experience with malaria intervention modelling and national programme planning.",
-        "core_angle_for_review": "A practical walk-through of evidence inputs, stratification, intervention selection and resource allocation, distinguishing WHO recommendations from local examples.",
-        "recommended_format": "RIDA technical note or process carousel",
-        "estimated_effort": "deep",
-        "best_channel": "RIDA",
-        "source_material": "WHO malaria SNT reference manual; verified published country applications; synthetic district example.",
-        "status": "backlog"
-      },
       {
         "id": "model-validation",
         "title_or_hook": "When is an infectious disease model fit for purpose?",
@@ -152,15 +140,27 @@
         "status": "backlog"
       },
       {
-        "id": "multimalmodpy-workflow",
-        "title_or_hook": "What I learned building reproducible multi-model workflows",
+        "id": "who-snt-process",
+        "title_or_hook": "What does the WHO subnational tailoring approach for malaria involve?",
         "lane": "evergreen",
-        "why_it_fits": "Public software development and computational epidemiology experience.",
-        "core_angle_for_review": "Traceability, documented assumptions, input validation, tests and fair model comparisons.",
-        "recommended_format": "RIDA technical note plus adapted personal reflection",
+        "why_it_fits": "Experience with malaria intervention modelling and national programme planning.",
+        "core_angle_for_review": "A practical walk-through of evidence inputs, stratification, intervention selection and resource allocation, distinguishing WHO recommendations from local examples.",
+        "recommended_format": "RIDA technical note or process carousel",
+        "estimated_effort": "deep",
+        "best_channel": "RIDA",
+        "source_material": "WHO malaria SNT reference manual; verified published country applications; synthetic district example.",
+        "status": "backlog"
+      },
+      {
+        "id": "professional-lessons",
+        "title_or_hook": "Professional lessons from research and technical consulting",
+        "lane": "evergreen",
+        "why_it_fits": "Draws on research and analytical work across organisational settings.",
+        "core_angle_for_review": "A generalisable lesson about quality, communication, methods or collaboration, illustrated only with public, synthetic or appropriately anonymised examples.",
+        "recommended_format": "Personal LinkedIn post or reflective blog article",
         "estimated_effort": "medium",
-        "best_channel": "Both",
-        "source_material": "Public MultiMalModPy repository and documentation; synthetic reproducible examples.",
+        "best_channel": "Personal profile",
+        "source_material": "Own reflections; exclude client, colleague and employer-specific incidents or confidential facts.",
         "status": "backlog"
       }
     ]
