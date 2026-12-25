@@ -58,6 +58,28 @@ class PublicFeedTests(unittest.TestCase):
         self.assertNotIn('why_it_fits', data)
         self.assertNotIn('Malaria report outside the news window', data)
 
+    def test_featured_links_supplement_limits_and_expire(self):
+        from brief import render_briefing
+        regular = [example(f'Malaria report {i}', 12) for i in range(31)]
+        features = [example(f'Malaria project {i}', 22, source='Bluesquare',
+                            url=f'https://www.bluesquarehub.com/update-{i}/',
+                            editorial_status='featured') for i in range(2)]
+        baseline = public_sections(regular, TODAY)[1]['items']
+        items = regular + features + features
+        public = public_sections(items, TODAY)[1]['items']
+        self.assertEqual(len(baseline), 6)
+        self.assertEqual(public[:6], baseline)
+        self.assertEqual([i['url'] for i in public[6:]], [i['url'] for i in features])
+        self.assertNotIn('featured', str(public))
+        briefing = render_briefing(items, TODAY)
+        for feature in features:
+            self.assertEqual(briefing.count(feature['url']), 1)
+        later = TODAY + dt.timedelta(days=9)
+        self.assertEqual(public_sections(items, later)[1]['items'], baseline)
+        self.assertNotIn('bluesquarehub.com', render_briefing(items, later))
+        rejected = dict(features[0], verification='rejected')
+        self.assertEqual(public_sections(regular + [rejected], TODAY)[1]['items'], baseline)
+
     def test_duplicate_urls_and_titles(self):
         same = example('Malaria disease surveillance')
         variants = [same, dict(same, url=same['url'] + '?utm_source=mail'),

@@ -21,7 +21,9 @@ def render_briefing(items, today):
         ('event','Upcoming events – by date',20),
     ):
         lines.extend(['',f'## {heading}'])
-        for item in groups[kind][:limit]:
+        for index, item in enumerate(groups[kind]):
+            if index >= limit and item.get('editorial_status') != 'featured':
+                continue
             date=item['event_date'] if kind=='event' else item['published_date']
             title=display_text(item['title'])
             publisher=display_text(item.get('publisher') or item['source'])

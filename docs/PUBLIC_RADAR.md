@@ -22,7 +22,7 @@ Preferred source for the Astro `/radar/` page:
 
 The file has `schema_version`, `generated_date`, `notice` and `sections[]`, each with an `id`, `title`, `description` and `items[]`. Each item contains `title`, `url`, `date`, `publisher` and `topic`. Website code should display only these fields, not the unfiltered `data/items.json` archive.
 
-Website code can consume this dedicated feed instead of duplicating filters over the full archive. Display its notice and generation date, and link the release archive. `previous_week` is the stable section ID for the older-news group; its documented window is 8–30 days. The index is limited to 12 recent items, 6 older items and 8 upcoming events. All records contain only `title`, `url`, `date`, `publisher` and `topic`.
+Website code can consume this dedicated feed instead of duplicating filters over the full archive. Display its notice and generation date, and link the release archive. `previous_week` is the stable section ID for the older-news group; its documented window is 8–30 days. The index normally lists up to 12 recent items, 6 older items and 8 upcoming events. Set an item’s `editorial_status` to `featured` in `data/items.json` to retain it beyond the normal section limits in the index and briefing. Featured links must still qualify for their date window and pass the usual public filters. They keep their original dates and expire automatically. All records contain only `title`, `url`, `date`, `publisher` and `topic`.
 
 No website repository, pull request or deployment is changed by this integration. A website needs its own code change and rebuild to consume the feed.
 

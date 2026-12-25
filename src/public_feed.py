@@ -156,6 +156,7 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
                 "date": date,
                 "publisher": display_text(item.get("publisher") or item.get("source") or "Original source"),
                 "topic": topic_label(title, str(item.get("category", ""))),
+                "_featured": item.get("editorial_status") == "featured",
                 "_score": score,
                 "_source_rank": source_rank(item),
             })
@@ -164,7 +165,8 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
         else:
             selected.sort(key=lambda i: (i["_source_rank"], -i["_score"], -int(i["date"].replace("-", "")), i["title"]))
         selected = [{k: v for k, v in record.items() if not k.startswith("_")}
-                    for record in selected[:MAX_ITEMS[key]]]
+                    for index, record in enumerate(selected)
+                    if index < MAX_ITEMS[key] or record["_featured"]]
         output.append({"id": key, "title": SECTION_INFO[key][0],
                        "description": SECTION_INFO[key][1], "items": selected})
     return output
