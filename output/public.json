@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-21",
+  "generated_date": "2026-12-25",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -17,11 +17,18 @@
           "topic": "Neglected tropical diseases"
         },
         {
-          "title": "Bhutan certified malaria-free by WHO",
-          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
-          "date": "2026-12-16",
-          "publisher": "WHO Global Malaria Programme",
-          "topic": "Malaria & subnational planning"
+          "title": "Update to COVID-19 vaccine composition",
+          "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
+          "date": "2026-12-23",
+          "publisher": "WHO Headlines",
+          "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Statement on the antigen composition of COVID-19 vaccines",
+          "url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines",
+          "date": "2026-12-21",
+          "publisher": "WHO Headlines",
+          "topic": "Vaccines & immunisation"
         },
         {
           "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
@@ -50,34 +57,6 @@
           "date": "2026-12-18",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
-        },
-        {
-          "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
-          "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
-          "date": "2026-12-17",
-          "publisher": "WHO Headlines",
-          "topic": "Infectious disease research"
-        },
-        {
-          "title": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
-          "url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
-          "date": "2026-12-14",
-          "publisher": "SNT Toolbox",
-          "topic": "Malaria & subnational planning"
-        },
-        {
-          "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
-          "url": "https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/",
-          "date": "2026-12-17",
-          "publisher": "DNDi",
-          "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Turning clinical evidence into mental health access for millions",
-          "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
-          "date": "2026-12-14",
-          "publisher": "Wellcome",
-          "topic": "Policy & implementation"
         }
       ]
     },
@@ -90,6 +69,13 @@
           "title": "World malaria report 2026",
           "url": "https://www.who.int/publications/i/item/9789240127111",
           "date": "2026-12-09",
+          "publisher": "WHO Global Malaria Programme",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "date": "2026-12-16",
           "publisher": "WHO Global Malaria Programme",
           "topic": "Malaria & subnational planning"
         },
@@ -115,18 +101,25 @@
           "topic": "Neglected tropical diseases"
         },
         {
-          "title": "WHO Director-General  announces support for vaccines, medical equipment during official visit to Cuba",
-          "url": "https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba",
-          "date": "2026-11-24",
-          "publisher": "WHO Headlines",
-          "topic": "Vaccines & immunisation"
+          "title": "Namibia eliminates trachoma as a public health problem",
+          "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+          "date": "2026-12-02",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
         },
         {
-          "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
-          "date": "2026-11-23",
-          "publisher": "WHO Disease Outbreak News",
-          "topic": "Vaccines & immunisation"
+          "title": "Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa",
+          "url": "https://www.bluesquarehub.com/malaria-molecular-surveillance-national-data-repositories/",
+          "date": "2026-12-03",
+          "publisher": "Bluesquare",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "Performance-based financing in the DRC: digitalizing strategic purchasing since 2015",
+          "url": "https://www.bluesquarehub.com/performance-based-financing-drc/",
+          "date": "2026-12-09",
+          "publisher": "Bluesquare",
+          "topic": "Policy & implementation"
         }
       ]
     },
