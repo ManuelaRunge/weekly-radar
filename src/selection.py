@@ -51,7 +51,21 @@ def is_scientific_publication(item):
     return False
 
 
+# Also check saved and manual records, including listings linked from other networks.
+SWISS_TPH_OR_TEACHING = re.compile(
+    r"\b(?:swiss[\s-]*tph|swiss[\s-]+tropical[\s-]+(?:and[\s-]+)?public[\s-]+health(?:[\s-]+institute)?|"
+    r"study[\s-]+with[\s-]+us|teaching|courses?(?![\s-]+of\b)|"
+    r"training(?![\s-]+(?:data|datasets?|sets?|models?)\b)|tutorials?|"
+    r"master[\s-]*class(?:es)?|(?:summer|winter)[\s-]+school|learning[\s-]+series|"
+    r"(?:cme|cpd)[\s-]+credits?|continuing[\s-]+(?:medical|professional)[\s-]+education|e[\s-]*learning|lectures?)\b",
+    re.I,
+)
+
+
 def excluded(item):
+    for field in ('source', 'publisher', 'title', 'url', 'category'):
+        if SWISS_TPH_OR_TEACHING.search(str(item.get(field, ''))):
+            return True
     if is_scientific_publication(item):
         return True
     text = ' '.join(str(item.get(k, '')) for k in ('source', 'url')).lower()

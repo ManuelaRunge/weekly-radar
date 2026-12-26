@@ -36,10 +36,30 @@ class PublicationScopeTests(unittest.TestCase):
         self.assertNotIn(data['title'], render_briefing(items, today))
         self.assertEqual(shortlist(items), [])
 
+    def test_swiss_tph_and_teaching_are_excluded_across_sources(self):
+        today = dt.datetime.now(dt.timezone.utc).date()
+        items = [dict(dict(title='Malaria event', source='Partner', url='https://example.org/news',
+                           method='manual', event_date=today.isoformat(), editorial_status='featured'), **fields)
+                 for fields in (
+                     dict(source='Swiss TPH Events'), dict(publisher='Swiss Tropical and Public Health Institute'),
+                     dict(url='https://jobs.swisstph.ch/Vacancies/1255'),
+                     dict(url='https://example.org/study-with-us/postgraduate'),
+                     dict(title='Malaria modelling short course'), dict(title='Malaria training workshop'),
+                     dict(title='Last day to claim CME credit'), dict(title='Virtual Professional Development Learning Series'),
+                     dict(category='teaching'), dict(title='Summer school in epidemiology'),
+                 )]
+        self.assertTrue(all(excluded(item) for item in items))
+        self.assertFalse(any(s['items'] for s in public_sections(items, today)))
+        self.assertNotIn('https://', render_briefing(items, today))
+        self.assertEqual(shortlist(items), [])
+        for title in ('Annual malaria conference', 'Public health webinar', 'Changing the course of malaria',
+                      'Training data for epidemic forecasts'):
+            self.assertFalse(excluded(dict(title=title)))
+
     def test_programme_reports_guidance_tools_and_events_stay_eligible(self):
         for url in ('https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-40#update',
                     'https://www.ecdc.europa.eu/en/publications-data/guidance',
                     'https://www.snt-toolbox.org/new-tool/',
                     'https://www.bluesquarehub.com/malaria-data/',
-                    'https://example.org/events/clinical-study-training'):
+                    'https://example.org/events/clinical-study-panel'):
             self.assertFalse(excluded(dict(url=url)))

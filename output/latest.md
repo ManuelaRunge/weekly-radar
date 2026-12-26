@@ -52,7 +52,6 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 
 ## Upcoming events – by date
 - **2027-01-05** [Host genetic variants and the incidence of clinical malaria among infected individuals in areas with and without a history of indoor residual spraying in eastern Uganda](https://www.ammnet.org/seminars/host-genetic-variants-and-the-incidence-of-clinical-malaria-among-infected-individuals-in-areas-with-and-without-a-history-of-indoor-residual-spraying-in-eastern-uganda) (AMMnet Events)
-- **2027-01-21** [Application Deadline for the 2027 Virtual Professional Development Learning Series](https://www.astmh.org/education-resources/ASTMH-Virtual-Professional-Development-Learning-Series) (ASTMH Events)
 - **2027-01-31** [MalVax 2027](https://www.malvax.org/) (MalVax)
 - **2027-04-26** [9th MIM Society Pan-African Malaria Conference - Kigali, Rwanda](https://www.mim-africa.org/mim-2027-registration) (MIM Society)
 - **2027-04-26** [Join AMMnet in Kigali for the 2027 AMMnet Annual Meeting!](https://www.ammnet.org/meetings/2027-ammnet-rwanda-meeting) (AMMnet Events)

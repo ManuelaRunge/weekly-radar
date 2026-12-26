@@ -9,7 +9,7 @@ Also follow AMMnet, the Measles Analytics Hub, the Vaccine Impact Modelling Cons
 
 Include global and national health-financing news from major funders: the Global Fund, Gavi, World Bank, Gates Foundation and Wellcome. Watch for pledges and replenishments, aid changes, grants and concessional loans, domestic health budgets, co-financing, insurance and health-financing reforms, and country-level allocations. Integrate relevant items into the existing sections and recency groups; do not create a separate funders or financing section. Distinguish a funding pledge or approval from an actual disbursement and retain the country, currency and amount only when supported by the original source.
 
-Exclude scientific journal articles and preprints from Weekly Radar. Retain public health news, surveillance bulletins, guidance, programme reports, tools and events.
+Exclude Swiss TPH items, teaching and training listings, courses, continuing education credits, scientific journal articles and preprints from Weekly Radar. Retain public health news, surveillance bulletins, guidance, programme reports, tools and events.
 
 ## Input reliability
 - Records may be website navigation links and dated or undated discovery leads, NOT vetted news.
@@ -26,7 +26,7 @@ Date range: news published within the previous 30 days only. Give the last 7 day
 Aim for ~6–10 worthwhile entries, not a fixed quota.
 Sections:
 1. At a glance: 2–4 notable themes, with evidence limitations
-2. On the Calendar: upcoming events, webinars, conferences, training, registration deadlines; chronological order, exact date/timezone and registration link if verifiable
+2. On the Calendar: upcoming events, webinars, conferences, registration deadlines; chronological order, exact date/timezone and registration link if verifiable
 3. On the Radar: last 7 days first, then 8–30 days; prioritize WHO global disease news over MalVax within each period; include SNT and Campaign Effectiveness updates when available; exact publication date
 4. Worth Reading: papers, guidance and reports; findings, methods and limitations only when accessible
 5. Tools & Resources: packages, datasets, model releases or reusable materials; version/date if verifiable

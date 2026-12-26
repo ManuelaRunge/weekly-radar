@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-26T10:54:12.400986+00:00",
+  "generated_utc": "2026-12-26T11:12:41.106667+00:00",
   "status": "UNVERIFIED_DISCOVERY_LEADS",
-  "instructions": "News is limited to the last 30 days; lead with the last 7 days and prioritize WHO global disease news over MalVax within each period. Sort upcoming events by event date. Include malaria subnational tailoring (SNT) and Campaign Effectiveness. Exclude scientific papers, preprints, malariasimulation and OpenMalaria tracking. Use en dashes, never em dashes; put the publisher in parentheses after each entry's original link. Use only verifiable details; do not invent dates or content. Read source pages when accessible.",
+  "instructions": "News is limited to the last 30 days; lead with the last 7 days and prioritize WHO global disease news over MalVax within each period. Sort upcoming events by event date. Include malaria subnational tailoring (SNT) and Campaign Effectiveness. Exclude Swiss TPH, teaching and training listings, scientific papers, preprints, malariasimulation and OpenMalaria tracking. Use en dashes, never em dashes; put the publisher in parentheses after each entry's original link. Use only verifiable details; do not invent dates or content. Read source pages when accessible.",
   "items": [
     {
       "title": "Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus",
@@ -571,20 +571,6 @@
       "published_date": "",
       "event_date": "2027-01-05",
       "first_seen": "2026-12-14",
-      "notes": "",
-      "verification": "unverified",
-      "method": "cards",
-      "editorial_status": "inbox",
-      "recency_group": "event"
-    },
-    {
-      "title": "Application Deadline for the 2027 Virtual Professional Development Learning Series",
-      "url": "https://www.astmh.org/education-resources/ASTMH-Virtual-Professional-Development-Learning-Series",
-      "source": "ASTMH Events",
-      "category": "events",
-      "published_date": "",
-      "event_date": "2027-01-21",
-      "first_seen": "2026-12-18",
       "notes": "",
       "verification": "unverified",
       "method": "cards",
