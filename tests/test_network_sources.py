@@ -48,11 +48,11 @@ class NetworkSourceTests(unittest.TestCase):
     def test_briefing_puts_publishers_in_parentheses_and_normalizes_dashes(self):
         today=dt.date(2026,10,17)
         items=[dict(title='Research\u2014update',url='https://example.org/news',source='VIMC',published_date='2026-10-16'),
-               dict(title='Event\u2014training',url='https://example.org/event',source='AMMnet Events',publisher='AMMnet',event_date='2026-11-03')]
+               dict(title='Event\u2014discussion',url='https://example.org/event',source='AMMnet Events',publisher='AMMnet',event_date='2026-11-03')]
         text=render_briefing(items,today)
         self.assertNotIn('\u2014',text)
         self.assertIn('[Research\u2013update](https://example.org/news) (VIMC)',text)
-        self.assertIn('[Event\u2013training](https://example.org/event) (AMMnet)',text)
+        self.assertIn('[Event\u2013discussion](https://example.org/event) (AMMnet)',text)
 
     def test_newsletter_packet_normalizes_archived_titles(self):
         today=dt.datetime.now(dt.timezone.utc).date().isoformat()

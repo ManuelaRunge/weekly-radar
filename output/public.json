@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -9,13 +9,6 @@
       "title": "This week",
       "description": "Source items published within the last seven days",
       "items": [
-        {
-          "title": "Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases",
-          "url": "https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases",
-          "date": "2026-12-18",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
         {
           "title": "Update to COVID-19 vaccine composition",
           "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
@@ -36,6 +29,20 @@
           "date": "2026-12-20",
           "publisher": "WHO Headlines",
           "topic": "Infectious disease research"
+        }
+      ]
+    },
+    {
+      "id": "previous_week",
+      "title": "Also worth reading",
+      "description": "Source items dated 8–30 days ago",
+      "items": [
+        {
+          "title": "Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases",
+          "url": "https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases",
+          "date": "2026-12-18",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
         },
         {
           "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
@@ -57,20 +64,34 @@
           "date": "2026-12-18",
           "publisher": "WHO Disease Outbreak News",
           "topic": "Infectious disease research"
-        }
-      ]
-    },
-    {
-      "id": "previous_week",
-      "title": "Also worth reading",
-      "description": "Source items dated 8–30 days ago",
-      "items": [
+        },
         {
-          "title": "World malaria report 2026",
-          "url": "https://www.who.int/publications/i/item/9789240127111",
-          "date": "2026-12-09",
-          "publisher": "WHO Global Malaria Programme",
-          "topic": "Malaria & subnational planning"
+          "title": "Global meeting charts the next phase of leishmaniasis control and elimination",
+          "url": "https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/",
+          "date": "2026-12-17",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "DNDi receives Google grant to harness AI technology to discover new drugs against river blindness",
+          "url": "https://dndi.org/news/2026/dndi-receives-google-grant-to-harness-ai-technology-to-discover-new-drugs-against-river-blindness/",
+          "date": "2026-12-17",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "From a workshop to a regional agenda: key takeaways from the Regional Health Campaign Integration Workshop",
+          "url": "https://campaigneffectiveness.org/from-a-workshop-to-a-regional-agenda-key-takeaways-from-the-regional-health-campaign-integration-workshop/",
+          "date": "2026-12-17",
+          "publisher": "Campaign Effectiveness resources",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+          "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+          "date": "2026-12-17",
+          "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
         },
         {
           "title": "Bhutan certified malaria-free by WHO",
@@ -80,11 +101,67 @@
           "topic": "Malaria & subnational planning"
         },
         {
+          "title": "Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer",
+          "url": "https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/",
+          "date": "2026-12-14",
+          "publisher": "SNT Toolbox",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "Integrated Digitization of Health Campaigns: Results and Lessons from Four Countries",
+          "url": "https://campaigneffectiveness.org/integrated-digitization-of-health-campaigns-results-and-lessons-from-four-countries/",
+          "date": "2026-12-14",
+          "publisher": "Campaign Effectiveness",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Turning clinical evidence into mental health access for millions",
+          "url": "https://wellcome.org/insights/articles/turning-clinical-evidence-mental-health-access-millions",
+          "date": "2026-12-14",
+          "publisher": "Wellcome",
+          "topic": "Policy & guidelines"
+        },
+        {
           "title": "WHO Global chikungunya surveillance",
           "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-49#chikungunya-surveillance",
           "date": "2026-12-11",
           "publisher": "WHO Weekly Epidemiological Record",
           "topic": "Infectious disease research"
+        },
+        {
+          "title": "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing",
+          "url": "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+          "date": "2026-12-11",
+          "publisher": "Gavi, the Vaccine Alliance",
+          "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Novo Nordisk Foundation supports DNDi contributions to pandemic preparedness to advance therapeutics R&D",
+          "url": "https://dndi.org/press-releases/2026/novo-nordisk-foundation-supports-dndi-contributions-to-pandemic-preparedness-to-advance-therapeutics-rd/",
+          "date": "2026-12-11",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
+          "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
+          "date": "2026-12-10",
+          "publisher": "ECDC News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Acoziborole partnership receives Global Health Technologies Coalition 2026 Innovating for Impact Award",
+          "url": "https://dndi.org/press-releases/2026/clone-this-for-pr-without-translations-2/",
+          "date": "2026-12-10",
+          "publisher": "DNDi",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "World malaria report 2026",
+          "url": "https://www.who.int/publications/i/item/9789240127111",
+          "date": "2026-12-09",
+          "publisher": "WHO Global Malaria Programme",
+          "topic": "Malaria & subnational planning"
         },
         {
           "title": "Malaria gains under pressure as disease changes and progress slows",
@@ -94,18 +171,46 @@
           "topic": "Malaria & subnational planning"
         },
         {
-          "title": "Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases",
-          "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases",
-          "date": "2026-11-27",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
+          "title": "Performance-based financing in the DRC: digitalizing strategic purchasing since 2015",
+          "url": "https://www.bluesquarehub.com/performance-based-financing-drc/",
+          "date": "2026-12-09",
+          "publisher": "Bluesquare",
+          "topic": "Policy & guidelines"
         },
         {
-          "title": "Namibia eliminates trachoma as a public health problem",
-          "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
-          "date": "2026-12-02",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
+          "title": "Wellcome invests £25mn in humanities and social sciences initiatives to unlock new health insights",
+          "url": "https://wellcome.org/insights/articles/wellcome-invests-25mn-new-hss-initiatives",
+          "date": "2026-12-08",
+          "publisher": "Wellcome",
+          "topic": "Policy & guidelines"
+        },
+        {
+          "title": "Surveillance and targeted testing for the early detection of zoonotic influenza in humans during the winter period in the EU/EEA",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/surveillance-and-targeted-testing-early-detection-zoonotic-influenza-humans",
+          "date": "2026-12-07",
+          "publisher": "ECDC Guidance",
+          "topic": "Policy & guidelines"
+        },
+        {
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "date": "2026-12-04",
+          "publisher": "WHO Disease Outbreak News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Ebola disease: Multi-country outbreak 2026",
+          "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+          "date": "2026-12-04",
+          "publisher": "ECDC News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Multi-country outbreak of cholera",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak",
+          "date": "2026-12-04",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Infectious disease research"
         },
         {
           "title": "Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa",
@@ -115,11 +220,88 @@
           "topic": "Malaria & subnational planning"
         },
         {
-          "title": "Performance-based financing in the DRC: digitalizing strategic purchasing since 2015",
-          "url": "https://www.bluesquarehub.com/performance-based-financing-drc/",
-          "date": "2026-12-09",
+          "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+          "date": "2026-12-03",
+          "publisher": "WHO Disease Outbreak News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Namibia eliminates trachoma as a public health problem",
+          "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+          "date": "2026-12-02",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Guidelines on the prevention of Treponema pallidum transmission through substances of human origin",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/guidelines-prevention-treponema-pallidum-transmission-through-substances-human",
+          "date": "2026-12-01",
+          "publisher": "ECDC Guidance",
+          "topic": "Policy & guidelines"
+        },
+        {
+          "title": "AI use cases in global health: from campaign forms to epidemic dashboards",
+          "url": "https://www.bluesquarehub.com/ai-use-cases-global-health/",
+          "date": "2026-12-01",
           "publisher": "Bluesquare",
-          "topic": "Policy & implementation"
+          "topic": "Digital health tools & systems"
+        },
+        {
+          "title": "One Region, three HIV epidemics: Why the European Region needs more than one response",
+          "url": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
+          "date": "2026-11-30",
+          "publisher": "ECDC News",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Joint animal and public health risk assessment of Shamonda virus in the European Union",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/joint-animal-and-public-health-risk-assessment-shamonda-virus-european-union",
+          "date": "2026-11-30",
+          "publisher": "ECDC Risk assessments",
+          "topic": "Infectious disease research"
+        },
+        {
+          "title": "Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases",
+          "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases",
+          "date": "2026-11-27",
+          "publisher": "WHO NTD",
+          "topic": "Neglected tropical diseases"
+        },
+        {
+          "title": "Major new funding announced for Gavi’s malaria vaccine programme",
+          "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
+          "date": "2026-11-27",
+          "publisher": "Gavi, the Vaccine Alliance",
+          "topic": "Malaria & subnational planning"
+        },
+        {
+          "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+          "date": "2026-11-27",
+          "publisher": "WHO Headlines",
+          "topic": "Policy & guidelines"
+        },
+        {
+          "title": "Why LifeNet chose IASO: running research across 6 countries in one platform",
+          "url": "https://www.bluesquarehub.com/why-lifenet-chose-iaso-running-research-across-6-countries-in-one-platform/",
+          "date": "2026-11-27",
+          "publisher": "Bluesquare",
+          "topic": "Digital health tools & systems"
+        },
+        {
+          "title": "Historic low in measles deaths, but immunization gaps threaten progress",
+          "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+          "date": "2026-11-27",
+          "publisher": "WHO Headlines",
+          "topic": "Vaccines & immunisation"
+        },
+        {
+          "title": "Progress toward measles elimination – worldwide, 2000–2025",
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025",
+          "date": "2026-11-27",
+          "publisher": "WHO Weekly Epidemiological Record",
+          "topic": "Vaccines & immunisation"
         }
       ]
     },

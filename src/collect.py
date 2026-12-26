@@ -27,7 +27,9 @@ def clean_url(url):
 def record(title,url,source,category,method,**kw):
     url=clean_url(url)
     if re.search(r'\bSNT\b|subnational[ -]tailoring', title, re.I):category='snt'
-    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title.strip()[:220],url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),verification='unverified',editorial_status='inbox')
+    title = title.strip()
+    title = title[:220]
+    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title,url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),verification='unverified',editorial_status='inbox')
 
 def date_from_text(text):
     text=str(text).strip()
@@ -247,12 +249,17 @@ def _collect_source(s):
             date=entry.get('published','') or entry.get('updated','')
             parsed_date=entry.get('published_parsed')
             publication=dt.date(*parsed_date[:3]).isoformat() if parsed_date else ''
-            link=entry.get('link',s['url'])
+            link=entry.get('link', '')
+            title=entry.get('title', '').strip()
+            if not link or not title:
+                continue
             # WHO's feed can reissue old news with a new feed timestamp. Prefer
             # the original publication date encoded in the canonical news URL.
             publication=url_dates(link).get('published_date') or publication
             summary=BeautifulSoup(entry.get('summary',''),'html.parser').get_text(' ',strip=True)[:1000] if s.get('keyword_groups') else ''
-            results.append(record(entry.get('title','Untitled'),link,s['name'],s['category'],'feed',published_date=publication,notes=f'Source feed date: {date}; original WHO URL date takes precedence when present; claims require review. '+summary))
+            results.append(record(title,link,s['name'],s['category'],'feed',published_date=publication,notes=f'Source feed date: {date}; original WHO URL date takes precedence when present; claims require review. '+summary))
+        if not results:
+            raise ValueError('Feed returned no entries with a title and link')
     else:
         soup=BeautifulSoup(r.text,'html.parser')
         for node in soup(['script','style','nav','footer','header']): node.decompose()

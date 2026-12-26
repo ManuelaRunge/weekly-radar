@@ -64,7 +64,7 @@ def release_notes(briefing, items, errors, now, tag='', run_url=''):
                   f'- Eligible news from 8–30 days ago: **{len(groups["last_30_days"])}**.',
                   f'- Upcoming events within 180 days: **{len(groups["event"])}**.',
                   '- Refreshed the reading inbox, public link index, editorial opportunities and ChatGPT preparation packet.',
-                  '- WHO leads within each news period; events are chronological.',
+                  '- The public index lists news newest first. The briefing prioritises WHO. Events appear soonest first.',
                   '- Automated discovery output; verify original sources before sharing.', '',
                   '## Collection status', ''])
     if errors:

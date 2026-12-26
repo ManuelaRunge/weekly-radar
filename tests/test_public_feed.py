@@ -58,7 +58,7 @@ class PublicFeedTests(unittest.TestCase):
         self.assertNotIn('why_it_fits', data)
         self.assertNotIn('Malaria report outside the news window', data)
 
-    def test_featured_links_supplement_limits_and_expire(self):
+    def test_no_item_cap_and_links_expire(self):
         from brief import render_briefing
         regular = [example(f'Malaria report {i}', 12) for i in range(31)]
         features = [example(f'Malaria project {i}', 22, source='Bluesquare',
@@ -67,9 +67,8 @@ class PublicFeedTests(unittest.TestCase):
         baseline = public_sections(regular, TODAY)[1]['items']
         items = regular + features + features
         public = public_sections(items, TODAY)[1]['items']
-        self.assertEqual(len(baseline), 6)
-        self.assertEqual(public[:6], baseline)
-        self.assertEqual([i['url'] for i in public[6:]], [i['url'] for i in features])
+        self.assertEqual(len(baseline), 31)
+        self.assertEqual(len(public), 33)
         self.assertNotIn('featured', str(public))
         briefing = render_briefing(items, TODAY)
         for feature in features:
@@ -79,6 +78,31 @@ class PublicFeedTests(unittest.TestCase):
         self.assertNotIn('bluesquarehub.com', render_briefing(items, later))
         rejected = dict(features[0], verification='rejected')
         self.assertEqual(public_sections(regular + [rejected], TODAY)[1]['items'], baseline)
+
+    def test_all_eligible_news_and_events_are_sorted_without_caps(self):
+        news = [example(f'Malaria bulletin {n}', n % 7) for n in range(16)]
+        events = [example(f'Malaria meeting {n}', event_date=f'2026-12-{n:02d}')
+                  for n in range(12, 0, -1)]
+        sections = public_sections(news + events, TODAY)
+        self.assertEqual([i['date'] for i in sections[0]['items']],
+                         sorted((i['published_date'] for i in news), reverse=True))
+        self.assertEqual([i['date'] for i in sections[2]['items']],
+                         sorted(i['event_date'] for i in events))
+
+    def test_new_topics_and_exclusions(self):
+        for title, topic in [
+            ('Cost-effectiveness of priority setting', 'Decision-making'),
+            ('Decision support for health campaigns', 'Decision-making'),
+            ('River blindness elimination', 'Neglected tropical diseases'),
+            ('Guidance on pandemic preparedness', 'Policy & guidelines'),
+            ('Updated recommendations for foodborne outbreaks', 'Policy & guidelines'),
+        ]:
+            with self.subTest(title=title):
+                item, = public_sections([example(title, category='epidemiology')], TODAY)[0]['items']
+                self.assertEqual(item['topic'], topic)
+        for title in ('Remembering a malaria researcher', 'Malaria photos',
+                      'Watch malaria updates on YouTube', 'New executive director for malaria programme'):
+            self.assertEqual(topic_score(example(title)), 0)
 
     def test_duplicate_urls_and_titles(self):
         same = example('Malaria disease surveillance')
@@ -105,13 +129,13 @@ class PublicFeedTests(unittest.TestCase):
                            topic_score(example('Global health update')))
         self.assertEqual(topic_score(example('Highlighted signals and events')), 0)
 
-    def test_who_priority_financing_and_valid_parenthesized_event_links(self):
-        who=example('Global health policy update', source='WHO Headlines')
+    def test_date_order_financing_and_valid_parenthesized_event_links(self):
+        who=example('Global health policy update', 2, source='WHO Headlines')
         specialist=example('Malaria transmission modelling report',url='https://malvax.org/news',source='MalVax')
         financing=example('Domestic budget allocation approved',url='https://example.org/finance',source='Funder',category='health-financing')
         event=example('Malaria programme webinar',event_date='2026-12-01',url='https://www.who.int/events/meeting-(mpag)')
         feed=public_sections([specialist,who,financing,event],TODAY)
-        self.assertEqual(feed[0]['items'][0]['publisher'],'WHO Headlines')
+        self.assertEqual(feed[0]['items'][-1]['publisher'],'WHO Headlines')
         self.assertIn('Domestic budget allocation approved',[i['title'] for i in feed[0]['items']])
         self.assertEqual(len(feed[2]['items']),1)
 
