@@ -1,0 +1,58 @@
+name: Notify website of Radar release
+
+on:
+  workflow_call:
+    inputs:
+      radar_tag:
+        type: string
+        required: true
+    secrets:
+      RADAR_WEBSITE_DEPLOY_KEY:
+        required: true
+  workflow_dispatch:
+    inputs:
+      radar_tag:
+        description: Published Radar tag to send again
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'ManuelaRunge/weekly-radar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Signal website from a clean runner without checking out scanner code
+        env:
+          RADAR_TAG: ${{ inputs.radar_tag }}
+          WEBSITE_KEY: ${{ secrets.RADAR_WEBSITE_DEPLOY_KEY }}
+          GIT_AUTHOR_NAME: Codex
+          GIT_AUTHOR_EMAIL: codex@openai.com
+          GIT_COMMITTER_NAME: Codex
+          GIT_COMMITTER_EMAIL: codex@openai.com
+        run: |
+          set -euo pipefail
+          [[ "$RADAR_TAG" =~ ^radar-[0-9]{8}[a-zA-Z0-9._-]+$ ]]
+          eval "$(ssh-agent -s)"
+          trap 'ssh-agent -k >/dev/null' EXIT
+          ssh-add - <<< "$WEBSITE_KEY"
+          unset WEBSITE_KEY
+          echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/known_hosts"
+          export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
+
+          git init -q
+          git remote add origin git@github.com:ManuelaRunge/ManuelaRunge.github.io.git
+          git fetch -q --no-tags --depth=1 --filter=blob:none origin master
+          master=$(git rev-parse FETCH_HEAD)
+          parents=(-p "$master")
+          # Keep the signal branch fast-forward only. Its files always match master.
+          previous=$(git ls-remote --heads origin refs/heads/radar-refresh)
+          if [[ -n "$previous" ]]; then
+            git fetch -q --no-tags --depth=1 --filter=blob:none origin radar-refresh
+            parents+=(-p "$(git rev-parse FETCH_HEAD)")
+          fi
+          signal=$(git commit-tree "$master^{tree}" "${parents[@]}" -m "$RADAR_TAG")
+          git push origin "$signal:refs/heads/radar-refresh"
+          echo "Sent $RADAR_TAG to the website."

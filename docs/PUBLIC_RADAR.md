@@ -24,7 +24,9 @@ The file has `schema_version`, `generated_date`, `notice` and `sections[]`, each
 
 Website code can consume this dedicated feed instead of duplicating filters over the full archive. Display its notice and generation date, and link the release archive. `previous_week` is the stable section ID for the older-news group; its documented window is 8–30 days. The public index has no fixed item limit. Featured status keeps a link in the longer briefing beyond its usual section limit. All links still expire at the end of their date window. All records contain only `title`, `url`, `date`, `publisher` and `topic`.
 
-The website reads the public feed at build time. Rebuild the site after a new release to refresh the current page and the archive.
+After the release is published, the scanner calls `refresh-website.yml` with its tag. A separate job sends a commit carrying that tag to the website's `radar-refresh` branch. The website requests the standard Pages deployment from `master`, refreshing the current page, archive and downloads together. Failed scans do not send a signal.
+
+The scanner secret `RADAR_WEBSITE_DEPLOY_KEY` matches the website deploy key named “Weekly Radar refresh signal”. It has repository write access. Only the isolated notification job receives it. The job makes a fast-forward push to `radar-refresh` and does not check out scanner code. To retry a missed notification, run “Notify website of Radar release” on main with the existing release tag. This does not repeat collection or create a release.
 
 ## Human editorial gate
 
