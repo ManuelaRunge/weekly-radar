@@ -15,6 +15,10 @@ This is an early starter: collected links are discovery leads and may include ir
 
 WHO discovery combines the RSS feed with the paginated headline listing and the Weekly Epidemiological Record (WER), since the feed can omit announcements. Headlines are followed until the 30-day cutoff or five pages. WER checks up to six linked HTML issues and uses each issue's explicit publication date; individual reports link directly to their article headings in the original issue. Duplicate WHO titles with the same publication date prefer the WER article. This avoids guessing report URLs from page ranges.
 
+## ECDC and journal feeds
+
+The scanner reads ECDC news, public health guidance and risk assessments. It screens PLOS Computational Biology, PLOS Medicine and eLife Epidemiology and Global Health using the article title and up to 1,000 characters of the feed summary. Journal records retain full titles and original publication dates. The summary is discarded after keyword matching. The public index applies a separate relevance check to the title and metadata.
+
 ## Modelling and research networks
 
 The weekly sources also include AMMnet (home, events and newsletters), Measles Analytics Hub (home, news and calendar), VIMC (dated news feed), TB-MAC (home, meetings and newsletters), DNDi (dated news cards), and CEMA at the University of Nairobi (home and news). AMMnet's event cards supply explicit event dates and titles. Empty TB-MAC and DNDi RSS feeds are avoided in favour of their public pages. Undated pages remain discovery leads in the archive; incomplete dates such as a day and month without a year are not promoted to recent news or upcoming events.
@@ -27,7 +31,7 @@ Additional financing sources are [the Global Fund's latest feed](https://www.the
 
 The weekly scanner reads the [SNT Toolbox RSS feed](https://www.snt-toolbox.org/feed/) and the latest 30 [Bluesquare blog](https://www.bluesquarehub.com/blog/) posts through the public WordPress API. It uses the RSS publication date and WordPress UTC publication date. Empty RSS feeds and WordPress responses without dated posts are reported as collection errors. The same URL retains any manual metadata and appears once.
 
-Articles from these publishers can mention OpenMalaria or a product name without a disease keyword. The usual date windows, editorial exclusions, WHO priority and public section limits still apply.
+Articles from these publishers can mention OpenMalaria or a product name without a disease keyword. The usual date windows, editorial exclusions and public filters still apply. The briefing keeps WHO priority. The public index orders news by publication date and events by start date.
 
 ## Conference monitoring
 

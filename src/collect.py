@@ -27,7 +27,10 @@ def clean_url(url):
 def record(title,url,source,category,method,**kw):
     url=clean_url(url)
     if re.search(r'\bSNT\b|subnational[ -]tailoring', title, re.I):category='snt'
-    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title.strip()[:220],url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),verification='unverified',editorial_status='inbox')
+    title = title.strip()
+    if method != 'journal':
+        title = title[:220]
+    return dict(id=hashlib.sha256(url.encode()).hexdigest()[:16],title=title,url=url,source=source,category=category,method=method,first_seen=TODAY,published_date=kw.get('published_date',''),event_date=kw.get('event_date',''),notes=kw.get('notes',''),verification='unverified',editorial_status='inbox')
 
 def date_from_text(text):
     text=str(text).strip()
@@ -186,7 +189,15 @@ def parse_cards(html, source):
 def collect_source(source):
     records=_collect_source(source)
     groups=source.get('keyword_groups',[])
-    return [item for item in records if keyword_match(item['title']+' '+item.get('notes',''),groups)]
+    selected = []
+    for item in records:
+        # Journal abstracts can be used for selection without saving their text.
+        text = item['title'] + ' ' + item.pop('_abstract', item.get('notes', ''))
+        if source.get('journal'):
+            text = re.sub(r'\b(?:synaptic|neural|neuronal|\w+ergic)\s+transmission\b', ' ', text, flags=re.I)
+        if keyword_match(text, groups):
+            selected.append(item)
+    return selected
 
 
 def parse_astmh_meetings(html, source):
@@ -247,12 +258,25 @@ def _collect_source(s):
             date=entry.get('published','') or entry.get('updated','')
             parsed_date=entry.get('published_parsed')
             publication=dt.date(*parsed_date[:3]).isoformat() if parsed_date else ''
-            link=entry.get('link',s['url'])
+            link=entry.get('link', '')
+            title=entry.get('title', '').strip()
+            if not link or not title:
+                continue
             # WHO's feed can reissue old news with a new feed timestamp. Prefer
             # the original publication date encoded in the canonical news URL.
             publication=url_dates(link).get('published_date') or publication
             summary=BeautifulSoup(entry.get('summary',''),'html.parser').get_text(' ',strip=True)[:1000] if s.get('keyword_groups') else ''
-            results.append(record(entry.get('title','Untitled'),link,s['name'],s['category'],'feed',published_date=publication,notes=f'Source feed date: {date}; original WHO URL date takes precedence when present; claims require review. '+summary))
+            if s.get('journal'):
+                title = ' '.join(BeautifulSoup(title, 'html.parser').get_text().split())
+                if not title:
+                    continue
+                item = record(title, link, s['name'], s['category'], 'journal', published_date=publication)
+                item['_abstract'] = summary
+                results.append(item)
+            else:
+                results.append(record(title,link,s['name'],s['category'],'feed',published_date=publication,notes=f'Source feed date: {date}; original WHO URL date takes precedence when present; claims require review. '+summary))
+        if not results:
+            raise ValueError('Feed returned no entries with a title and link')
     else:
         soup=BeautifulSoup(r.text,'html.parser')
         for node in soup(['script','style','nav','footer','header']): node.decompose()

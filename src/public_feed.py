@@ -20,10 +20,13 @@ TOPIC = re.compile(
     r"\b(malaria|malvax|ntds?|neglected tropical|leishmani\w*|filari\w*|"
     r"onchocer\w*|trachoma|schistosom\w*|dengue|cholera|yellow fever|"
     r"ebola|tuberculosis|measles|rabies|vaccin\w*|immuni[sz]\w*|"
-    r"vector.borne|epidemiolog\w*|epidemic\w*|outbreak|surveillance|"
+    r"vector.borne|epidemiolog\w*|epidemic\w*|outbreaks?|surveillance|"
     r"stratif\w*|tailor\w*|modelling|modeling|forecast\w*|"
     r"campaign effectiveness|health financing|health systems|"
-    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics)\b",
+    r"health policy|climate.sensitive infectious|antimicrobial resistance|tropical medicine|infectious disease dynamics|"
+    r"decision[- ](?:making|analysis|support)|guidance|guidelines?|recommendations?|"
+    r"health campaigns?|pandemic preparedness|river blindness|"
+    r"cost[- ]effectiveness|priority[- ]setting)\b",
     re.I,
 )
 GENERAL = re.compile(
@@ -45,11 +48,11 @@ METHODS = re.compile(
 JUNK = re.compile(
     r"^(highlighted signals and events|learn more|read more|view all|"
     r"skip to|home|homepage|news|latest news|events|resources|about us)$|"
-    r"\b(entertainment|celebrity|music video|train accident)\b",
+    r"\b(entertainment|celebrity|music video|train accident)\b|"
+    r"^remembering\b|\bphotos\b|\bon youtube\b|\bexecutive director\b",
     re.I,
 )
 SKIP_STATES = {"ignored", "rejected", "archived", "private", "do_not_publish"}
-MAX_ITEMS = {"this_week": 12, "previous_week": 6, "upcoming": 8}
 SECTION_INFO = {
     "this_week": ("This week", "Source items published within the last seven days"),
     "previous_week": ("Also worth reading", "Source items dated 8–30 days ago"),
@@ -83,14 +86,16 @@ def topic_label(title: str, category: str = "") -> str:
     text = title + " " + category
     if re.search(r"malaria|malvax|subnational tailor|stratification|\bsnt\b", text, re.I):
         return "Malaria & subnational planning"
-    if re.search(r"ntds?|neglected tropical|leishman|onchocer|filari|trachoma|schistosom|rabies", text, re.I):
+    if re.search(r"\bntds?\b|neglected tropical|river blindness|leishman|onchocer|filari|trachoma|schistosom|rabies", text, re.I):
         return "Neglected tropical diseases"
     if re.search(r"vaccin|immuni[sz]|measles", text, re.I):
         return "Vaccines & immunisation"
+    if re.search(r"decision[- ](?:making|analysis|support)|priority[- ]setting|cost[- ]effectiveness", text, re.I):
+        return "Decision-making"
+    if re.search(r"guidelines?|guidance|recommendations?|policy|financing|funding|strategy|implementation", text, re.I):
+        return "Policy & guidelines"
     if re.search(r"modell|modeling|epidemiolog|reproducib|statistical|data analy|forecast|\btools\b", text, re.I):
         return "Modelling & methods"
-    if re.search(r"policy|financing|funding|strategy|implementation", text, re.I):
-        return "Policy & implementation"
     if category == "digital-health":
         return "Digital health tools & systems"
     return "Infectious disease research"
@@ -98,7 +103,7 @@ def topic_label(title: str, category: str = "") -> str:
 
 def topic_score(item: dict) -> int:
     title = str(item.get("title", "")).strip()
-    if not title or len(title) > 210 or JUNK.search(title):
+    if not title or (len(title) > 210 and item.get("method") != "journal") or JUNK.search(title):
         return 0
     financing = item.get("category") == "health-financing"
     # Specialist headlines may only name a product such as IASO or OpenHEXA.
@@ -133,12 +138,6 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
         seen_urls, seen_titles = set(), set()
         for item in candidates:
             raw_url = str(item.get("url", ""))
-            if not safe_url(raw_url):
-                continue
-            if str(item.get("editorial_status", "")).lower() in SKIP_STATES:
-                continue
-            if str(item.get("verification", "")).lower() == "rejected":
-                continue
             score = topic_score(item)
             if score < 4:
                 continue
@@ -156,17 +155,16 @@ def public_sections(items: list[dict], today: dt.date) -> list[dict]:
                 "date": date,
                 "publisher": display_text(item.get("publisher") or item.get("source") or "Original source"),
                 "topic": topic_label(title, str(item.get("category", ""))),
-                "_featured": item.get("editorial_status") == "featured",
                 "_score": score,
                 "_source_rank": source_rank(item),
             })
         if key == "upcoming":
             selected.sort(key=lambda i: (i["date"], -i["_score"], i["_source_rank"], i["title"]))
         else:
-            selected.sort(key=lambda i: (i["_source_rank"], -i["_score"], -int(i["date"].replace("-", "")), i["title"]))
+            # Newest first; no source is preferred and there is no fixed cap.
+            selected.sort(key=lambda i: (-int(i["date"].replace("-", "")), -i["_score"], i["title"]))
         selected = [{k: v for k, v in record.items() if not k.startswith("_")}
-                    for index, record in enumerate(selected)
-                    if index < MAX_ITEMS[key] or record["_featured"]]
+                    for record in selected]
         output.append({"id": key, "title": SECTION_INFO[key][0],
                        "description": SECTION_INFO[key][1], "items": selected})
     return output
