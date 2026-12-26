@@ -1,4 +1,4 @@
-# RIDA Radar – briefing (2026-12-25)
+# RIDA Radar – briefing (2026-12-26)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
@@ -13,6 +13,13 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-20** [Middle East respiratory syndrome (MERS) - China](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638) (WHO Disease Outbreak News)
 - **2026-12-20** [WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola](https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola) (WHO Headlines)
 - **2026-12-19** [Nipah virus infection-India](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634) (WHO Disease Outbreak News)
+- **2026-12-22** [The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014144) (PLOS Computational Biology)
+- **2026-12-21** [Data aggregation and mechanistic modeling enable dose-response analysis of SARS-CoV-1 in non-human primates](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1014380) (PLOS Computational Biology)
+- **2026-12-21** [Do standard model assumptions realistically represent HIV dynamics in sex workers? A modelling analysis of South African data](https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1015029) (PLOS Computational Biology)
+- **2026-12-21** [Plenary Sessions on YouTube](https://www.astmh.org/blog/December-2026/ASTMH-2026-Annual-Meeting-Plenaries-on-YouTube) (ASTMH News)
+- **2026-12-21** [Remembering Professor Vis Navaratnam](https://dndi.org/news/2026/remembering-professor-vis-navaratnam/) (DNDi)
+
+## Other updates – 8–30 days ago
 - **2026-12-18** [Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases](https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases) (WHO NTD)
 - **2026-12-18** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636) (WHO Disease Outbreak News)
 - **2026-12-18** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
@@ -20,10 +27,6 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-18** [Mpox clade Ia, Germany](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633) (WHO Disease Outbreak News)
 - **2026-12-18** [Update on diphtheria in Australia](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#diphtheria-australia-heading) (WHO Weekly Epidemiological Record)
 - **2026-12-18** [Yellow fever - WHO African Region](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637) (WHO Disease Outbreak News)
-- **2026-12-21** [Plenary Sessions on YouTube](https://www.astmh.org/blog/December-2026/ASTMH-2026-Annual-Meeting-Plenaries-on-YouTube) (ASTMH News)
-- **2026-12-21** [Remembering Professor Vis Navaratnam](https://dndi.org/news/2026/remembering-professor-vis-navaratnam/) (DNDi)
-
-## Other updates – 8–30 days ago
 - **2026-12-17** [WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola) (WHO Headlines)
 - **2026-12-16** [Bhutan certified malaria-free by WHO](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who) (WHO Global Malaria Programme)
 - **2026-12-15** [WHO’s Global Public Health Intelligence Activities – 2025](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635) (WHO Disease Outbreak News)
@@ -47,13 +50,6 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-11-27** [Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases](https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases) (WHO NTD)
 - **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
 - **2026-11-26** [WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment](https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment) (WHO Headlines)
-- **2026-12-17** [From a workshop to a regional agenda: key takeaways from the Regional Health Campaign Integration Workshop](https://campaigneffectiveness.org/from-a-workshop-to-a-regional-agenda-key-takeaways-from-the-regional-health-campaign-integration-workshop/) (Campaign Effectiveness resources)
-- **2026-12-14** [Integrated Digitization of Health Campaigns: Results and Lessons from Four Countries](https://campaigneffectiveness.org/integrated-digitization-of-health-campaigns-results-and-lessons-from-four-countries/) (Campaign Effectiveness)
-- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
-- **2026-12-10** [December News Roundup](https://mailchi.mp/taskforce/december-2026-news-roundup) (Campaign Effectiveness)
-- **2026-12-17** [DNDi receives Google grant to harness AI technology to discover new drugs against river blindness](https://dndi.org/news/2026/dndi-receives-google-grant-to-harness-ai-technology-to-discover-new-drugs-against-river-blindness/) (DNDi)
-- **2026-12-17** [Global meeting charts the next phase of leishmaniasis control and elimination](https://dndi.org/news/2026/global-meeting-charts-the-next-phase-of-leishmaniasis-control-and-elimination/) (DNDi)
-- **2026-12-14** [Dr Tenu Avafia to become new Executive Director of the Drugs for Neglected Diseases initiative](https://dndi.org/press-releases/2026/dr-tenu-avafia-to-become-new-executive-director-of-the-drugs-for-neglected-diseases-initiative/) (DNDi)
 - **2026-12-09** [Performance-based financing in the DRC: digitalizing strategic purchasing since 2015](https://www.bluesquarehub.com/performance-based-financing-drc/) (Bluesquare)
 - **2026-12-03** [Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa](https://www.bluesquarehub.com/malaria-molecular-surveillance-national-data-repositories/) (Bluesquare)
 
