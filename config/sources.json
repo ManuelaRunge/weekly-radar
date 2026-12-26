@@ -39,5 +39,8 @@
  {"name":"FESTMIH Congress","url":"https://www.festmih.eu/pages/biennial-congress","category":"events","method":"page","priority":"core"},
  {"name":"RSTMH Events","url":"https://www.rstmh.org/events","category":"events","method":"page","priority":"core"},
  {"name":"RSTMH News","url":"https://www.rstmh.org/news","category":"global-health","method":"page","priority":"core"},
- {"name":"EPIDEMICS","url":"https://www.elsevier.com/events/conferences/all/international-conference-on-infectious-disease-dynamics","category":"events","method":"page","priority":"core"}
+ {"name":"EPIDEMICS","url":"https://www.elsevier.com/events/conferences/all/international-conference-on-infectious-disease-dynamics","category":"events","method":"page","priority":"core"},
+ {"name":"ECDC News","url":"https://www.ecdc.europa.eu/en/taxonomy/term/1307/feed","category":"global-health","method":"feed","priority":"core"},
+ {"name":"ECDC Guidance","url":"https://www.ecdc.europa.eu/en/taxonomy/term/1301/feed","category":"guidelines","method":"feed","priority":"core"},
+ {"name":"ECDC Risk assessments","url":"https://www.ecdc.europa.eu/en/taxonomy/term/1295/feed","category":"global-health","method":"feed","priority":"core"}
 ]

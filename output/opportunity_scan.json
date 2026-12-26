@@ -1,22 +1,8 @@
 {
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
-      {
-        "title_or_hook": "Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases",
-        "lane": "timely",
-        "source_date": "2026-12-18",
-        "source_url": "https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases",
-        "publisher": "WHO NTD",
-        "why_it_fits": "Connects disease control evidence with implementation and policy.",
-        "core_angle_for_review": "Which data, surveillance or programme decisions are relevant, and what remains uncertain?",
-        "recommended_format": "Short source-linked commentary",
-        "estimated_effort": "medium",
-        "best_channel": "RIDA",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
       {
         "title_or_hook": "Update to COVID-19 vaccine composition",
         "lane": "timely",
@@ -51,48 +37,6 @@
         "source_date": "2026-12-20",
         "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
         "publisher": "WHO Headlines",
-        "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
-        "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
-        "recommended_format": "Source-linked research commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
-        "lane": "timely",
-        "source_date": "2026-12-18",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
-        "publisher": "WHO Disease Outbreak News",
-        "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
-        "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
-        "recommended_format": "Source-linked research commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Meeting of the Strategic Advisory Group of Experts on Immunization, October 2026: conclusions and recommendations",
-        "lane": "timely",
-        "source_date": "2026-12-18",
-        "source_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#sage-october-2026-heading",
-        "publisher": "WHO Weekly Epidemiological Record",
-        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
-        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
-        "recommended_format": "Brief evidence-focused commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Yellow fever - WHO African Region",
-        "lane": "timely",
-        "source_date": "2026-12-18",
-        "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
-        "publisher": "WHO Disease Outbreak News",
         "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
         "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
         "recommended_format": "Source-linked research commentary",

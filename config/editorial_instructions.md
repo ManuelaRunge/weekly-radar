@@ -9,6 +9,8 @@ Also follow AMMnet, the Measles Analytics Hub, the Vaccine Impact Modelling Cons
 
 Include global and national health-financing news from major funders: the Global Fund, Gavi, World Bank, Gates Foundation and Wellcome. Watch for pledges and replenishments, aid changes, grants and concessional loans, domestic health budgets, co-financing, insurance and health-financing reforms, and country-level allocations. Integrate relevant items into the existing sections and recency groups; do not create a separate funders or financing section. Distinguish a funding pledge or approval from an actual disbursement and retain the country, currency and amount only when supported by the original source.
 
+Exclude scientific journal articles and preprints from Weekly Radar. Retain public health news, surveillance bulletins, guidance, programme reports, tools and events.
+
 ## Input reliability
 - Records may be website navigation links and dated or undated discovery leads, NOT vetted news.
 - Treat `first_seen` as collection date only. Publication dates, deadlines, event dates, and LinkedIn post dates require original-source verification.

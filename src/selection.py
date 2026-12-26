@@ -23,7 +23,37 @@ def is_development_post(item):
             or (publisher == ('Bluesquare', 'wordpress') and url.startswith('https://www.bluesquarehub.com/')))
 
 
+# Direct papers can arrive via a network listing or a manual link as well as a journal.
+PAPER_HOSTS = (
+    'journals.plos.org', 'elifesciences.org', 'doi.org', 'pubmed.ncbi.nlm.nih.gov',
+    'pmc.ncbi.nlm.nih.gov', 'arxiv.org', 'medrxiv.org', 'biorxiv.org', 'researchsquare.com',
+)
+PAPER_PATH = re.compile(r'/(?:articles?|content|science/article|doi(?:/full|/abs)?)/', re.I)
+PUBLISHER_HOSTS = (
+    'nature.com', 'springer.com', 'biomedcentral.com', 'sciencedirect.com', 'thelancet.com',
+    'bmj.com', 'nejm.org', 'wiley.com', 'frontiersin.org', 'oup.com', 'science.org',
+    'jamanetwork.com', 'tandfonline.com', 'mdpi.com',
+)
+
+
+def is_scientific_publication(item):
+    if item.get('method') in ('journal', 'preprint') or item.get('category') in ('journal', 'preprint', 'scientific-publication'):
+        return True
+    try:
+        url = urlsplit(item.get('url') or '')
+    except ValueError:
+        return False
+    host = (url.hostname or '').lower().rstrip('.')
+    if any(host == name or host.endswith('.' + name) for name in PAPER_HOSTS):
+        return True
+    if any(host == name or host.endswith('.' + name) for name in PUBLISHER_HOSTS):
+        return bool(PAPER_PATH.search(url.path))
+    return False
+
+
 def excluded(item):
+    if is_scientific_publication(item):
+        return True
     text = ' '.join(str(item.get(k, '')) for k in ('source', 'url')).lower()
     if 'malariasimulation' in text:
         return True
