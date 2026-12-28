@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-26",
+  "generated_date": "2026-12-28",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
     "timely": [
@@ -30,35 +30,9 @@
         "best_channel": "Personal profile",
         "source_material": "Original linked publication (must be read and checked before posting)",
         "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-        "lane": "timely",
-        "source_date": "2026-12-20",
-        "source_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
-        "publisher": "WHO Headlines",
-        "why_it_fits": "Relevant to infectious disease epidemiology and evidence synthesis.",
-        "core_angle_for_review": "What should be checked in the original source before drawing programmatic conclusions?",
-        "recommended_format": "Source-linked research commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
       }
     ],
     "evergreen": [
-      {
-        "id": "model-validation",
-        "title_or_hook": "When is an infectious disease model fit for purpose?",
-        "lane": "evergreen",
-        "why_it_fits": "Experience comparing and harmonising mathematical and simulation models.",
-        "core_angle_for_review": "Calibration, independent evidence, uncertainty, multiple outcomes and domain of applicability; validation is not proof of correctness.",
-        "recommended_format": "RIDA methods checklist and blog article",
-        "estimated_effort": "deep",
-        "best_channel": "RIDA",
-        "source_material": "Own model-validation principles; methodological papers; synthetic modelling comparisons.",
-        "status": "backlog"
-      },
       {
         "id": "r-packages-2026",
         "title_or_hook": "Five R packages I kept coming back to in 2026",
@@ -96,15 +70,27 @@
         "status": "backlog"
       },
       {
-        "id": "professional-lessons",
-        "title_or_hook": "Professional lessons from research and technical consulting",
+        "id": "model-validation",
+        "title_or_hook": "When is an infectious disease model fit for purpose?",
         "lane": "evergreen",
-        "why_it_fits": "Draws on research and analytical work across organisational settings.",
-        "core_angle_for_review": "A generalisable lesson about quality, communication, methods or collaboration, illustrated only with public, synthetic or appropriately anonymised examples.",
-        "recommended_format": "Personal LinkedIn post or reflective blog article",
-        "estimated_effort": "medium",
-        "best_channel": "Personal profile",
-        "source_material": "Own reflections; exclude client, colleague and employer-specific incidents or confidential facts.",
+        "why_it_fits": "Experience comparing and harmonising mathematical and simulation models.",
+        "core_angle_for_review": "Calibration, independent evidence, uncertainty, multiple outcomes and domain of applicability; validation is not proof of correctness.",
+        "recommended_format": "RIDA methods checklist and blog article",
+        "estimated_effort": "deep",
+        "best_channel": "RIDA",
+        "source_material": "Own model-validation principles; methodological papers; synthetic modelling comparisons.",
+        "status": "backlog"
+      },
+      {
+        "id": "turtle-logo",
+        "title_or_hook": "Why a turtle? The story behind RIDA",
+        "lane": "evergreen",
+        "why_it_fits": "Introduces the independent platform and the person behind it.",
+        "core_angle_for_review": "Explain the actual intended meaning of the logo and the development of the visual identity, without inventing symbolism.",
+        "recommended_format": "First-person LinkedIn story plus distinct RIDA platform introduction",
+        "estimated_effort": "quick",
+        "best_channel": "Both",
+        "source_material": "Own logo iterations, original branding notes and personal rationale.",
         "status": "backlog"
       }
     ]

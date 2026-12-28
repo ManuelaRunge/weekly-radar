@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-26",
+  "generated_date": "2026-12-28",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -22,13 +22,6 @@
           "date": "2026-12-21",
           "publisher": "WHO Headlines",
           "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
-          "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
-          "date": "2026-12-20",
-          "publisher": "WHO Headlines",
-          "topic": "Infectious disease research"
         }
       ]
     },
@@ -37,6 +30,13 @@
       "title": "Also worth reading",
       "description": "Source items dated 8–30 days ago",
       "items": [
+        {
+          "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+          "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
+          "date": "2026-12-20",
+          "publisher": "WHO Headlines",
+          "topic": "Infectious disease research"
+        },
         {
           "title": "Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases",
           "url": "https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases",
@@ -260,48 +260,6 @@
           "date": "2026-11-30",
           "publisher": "ECDC Risk assessments",
           "topic": "Infectious disease research"
-        },
-        {
-          "title": "Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases",
-          "url": "https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases",
-          "date": "2026-11-27",
-          "publisher": "WHO NTD",
-          "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Major new funding announced for Gavi’s malaria vaccine programme",
-          "url": "https://www.gavi.org/news/media-room/major-new-funding-announced-gavis-malaria-vaccine-programme",
-          "date": "2026-11-27",
-          "publisher": "Gavi, the Vaccine Alliance",
-          "topic": "Malaria & subnational planning"
-        },
-        {
-          "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
-          "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
-          "date": "2026-11-27",
-          "publisher": "WHO Headlines",
-          "topic": "Policy & guidelines"
-        },
-        {
-          "title": "Why LifeNet chose IASO: running research across 6 countries in one platform",
-          "url": "https://www.bluesquarehub.com/why-lifenet-chose-iaso-running-research-across-6-countries-in-one-platform/",
-          "date": "2026-11-27",
-          "publisher": "Bluesquare",
-          "topic": "Digital health tools & systems"
-        },
-        {
-          "title": "Historic low in measles deaths, but immunization gaps threaten progress",
-          "url": "https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
-          "date": "2026-11-27",
-          "publisher": "WHO Headlines",
-          "topic": "Vaccines & immunisation"
-        },
-        {
-          "title": "Progress toward measles elimination – worldwide, 2000–2025",
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025",
-          "date": "2026-11-27",
-          "publisher": "WHO Weekly Epidemiological Record",
-          "topic": "Vaccines & immunisation"
         }
       ]
     },

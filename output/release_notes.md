@@ -1,13 +1,15 @@
 # RIDA Radar – run notes
 
-Generated (UTC): 2026-12-26T11:12:41.756773+00:00
+Generated (UTC): 2026-12-28T16:30:32.211991+00:00
 
-Tag: `radar-20261226T111239Z-scope`
+Tag: `radar-20261228T163032Z-52337193911-1`
+
+[Workflow run](https://github.com/ManuelaRunge/weekly-radar/actions/runs/52337193911)
 
 ## Run summary
 
-- Eligible news from the last 7 days: **10**.
-- Eligible news from 8–30 days ago: **61**.
+- Eligible news from the last 7 days: **7**.
+- Eligible news from 8–30 days ago: **56**.
 - Upcoming events within 180 days: **4**.
 - Refreshed the reading inbox, public link index, editorial opportunities and ChatGPT preparation packet.
 - The public index lists news newest first. The briefing prioritises WHO. Events appear soonest first.
@@ -15,17 +17,16 @@ Tag: `radar-20261226T111239Z-scope`
 
 ## Collection status
 
-Completed with **5 source error(s)**; coverage is incomplete.
+Completed with **4 source error(s)**; coverage is incomplete.
 
 - **Gates Foundation**: Gates news listing configuration not found
 - **COR-NTD**: 403 Client Error: Forbidden for url: https://www.cor-ntd.org/
-- **ECTMIH**: HTTPSConnectionPool(host='ectmih2027.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ectmih2027.eu', port=443) at 0x7fb78d040530>, 'Connection to ectmih2027.eu timed out. (connect timeout=20)'))
 - **RSTMH Events**: 403 Client Error: Forbidden for url: https://www.rstmh.org/events
 - **RSTMH News**: 403 Client Error: Forbidden for url: https://www.rstmh.org/news
 
 ## Briefing
 
-# RIDA Radar – briefing (2026-12-26)
+# RIDA Radar – briefing (2026-12-28)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
@@ -37,13 +38,13 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-22** [IPC South Sudan food insecurity and malnutrition analysis](https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis) (WHO Headlines)
 - **2026-12-21** [Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo](https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo) (WHO Headlines)
 - **2026-12-21** [Statement on the antigen composition of COVID-19 vaccines](https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines) (WHO Headlines)
-- **2026-12-20** [Middle East respiratory syndrome (MERS) - China](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638) (WHO Disease Outbreak News)
-- **2026-12-20** [WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola](https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola) (WHO Headlines)
-- **2026-12-19** [Nipah virus infection-India](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634) (WHO Disease Outbreak News)
 - **2026-12-21** [Plenary Sessions on YouTube](https://www.astmh.org/blog/December-2026/ASTMH-2026-Annual-Meeting-Plenaries-on-YouTube) (ASTMH News)
 - **2026-12-21** [Remembering Professor Vis Navaratnam](https://dndi.org/news/2026/remembering-professor-vis-navaratnam/) (DNDi)
 
 ## Other updates – 8–30 days ago
+- **2026-12-20** [Middle East respiratory syndrome (MERS) - China](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638) (WHO Disease Outbreak News)
+- **2026-12-20** [WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola](https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola) (WHO Headlines)
+- **2026-12-19** [Nipah virus infection-India](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634) (WHO Disease Outbreak News)
 - **2026-12-18** [Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases](https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-(dtag)-for-neglected-tropical-diseases) (WHO NTD)
 - **2026-12-18** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636) (WHO Disease Outbreak News)
 - **2026-12-18** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
@@ -68,12 +69,9 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
 - **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
 - **2026-12-01** [Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis](https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis) (WHO Headlines)
-- **2026-11-27** [Highlighted signals and events](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#signals-highlighted-signals-and-events) (WHO Weekly Epidemiological Record)
-- **2026-11-27** [Historic low in measles deaths, but immunization gaps threaten progress](https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress) (WHO Headlines)
-- **2026-11-27** [Progress toward measles elimination – worldwide, 2000–2025](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-47#measles-progress-toward-measles-elimination-worldwide-2000-2025) (WHO Weekly Epidemiological Record)
-- **2026-11-27** [Public notice and comments on the proposed members of the WHO Technical Advisory Group on Leishmaniases](https://www.who.int/news-room/articles-detail/public-notice-and-comments-on-the-proposed-members-of-the-who-technical-advisory-group-on-leishmaniases) (WHO NTD)
-- **2026-11-27** [WHO issues updated Ebola response recommendations, calling for improved security and accelerated research](https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research) (WHO Headlines)
-- **2026-11-26** [WHO Director-General visits Haiti, announces US$ 1 million in support for critical hospital equipment](https://www.who.int/news/item/26-11-2026-who-director-general-visits-haiti--announces-usd1-million-in-support-for-critical-hospital-equipment) (WHO Headlines)
+- **2026-12-17** [From a workshop to a regional agenda: key takeaways from the Regional Health Campaign Integration Workshop](https://campaigneffectiveness.org/from-a-workshop-to-a-regional-agenda-key-takeaways-from-the-regional-health-campaign-integration-workshop/) (Campaign Effectiveness resources)
+- **2026-12-14** [Integrated Digitization of Health Campaigns: Results and Lessons from Four Countries](https://campaigneffectiveness.org/integrated-digitization-of-health-campaigns-results-and-lessons-from-four-countries/) (Campaign Effectiveness)
+- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-09** [Performance-based financing in the DRC: digitalizing strategic purchasing since 2015](https://www.bluesquarehub.com/performance-based-financing-drc/) (Bluesquare)
 - **2026-12-03** [Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa](https://www.bluesquarehub.com/malaria-molecular-surveillance-national-data-repositories/) (Bluesquare)
 
