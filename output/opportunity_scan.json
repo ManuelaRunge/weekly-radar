@@ -1,37 +1,8 @@
 {
-  "generated_date": "2026-12-28",
+  "generated_date": "2027-01-01",
   "notice": "Planning leads only. Automated titles and suggested questions are not summaries of original findings. Read and verify sources; human review is required before any publication.",
   "lanes": {
-    "timely": [
-      {
-        "title_or_hook": "Update to COVID-19 vaccine composition",
-        "lane": "timely",
-        "source_date": "2026-12-23",
-        "source_url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition",
-        "publisher": "WHO Headlines",
-        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
-        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
-        "recommended_format": "Brief evidence-focused commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      },
-      {
-        "title_or_hook": "Statement on the antigen composition of COVID-19 vaccines",
-        "lane": "timely",
-        "source_date": "2026-12-21",
-        "source_url": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines",
-        "publisher": "WHO Headlines",
-        "why_it_fits": "Research interests in vaccines, malaria and intervention modelling.",
-        "core_angle_for_review": "What evidence is needed to translate vaccine research or policy into delivery decisions?",
-        "recommended_format": "Brief evidence-focused commentary",
-        "estimated_effort": "quick",
-        "best_channel": "Personal profile",
-        "source_material": "Original linked publication (must be read and checked before posting)",
-        "status": "unreviewed_discovery_lead"
-      }
-    ],
+    "timely": [],
     "evergreen": [
       {
         "id": "r-packages-2026",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "1c9ef6eae9d91140",
+    "title": "Middle East respiratory syndrome (MERS) - China",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
+    "source": "WHO Disease Outbreak News",
+    "category": "global-health",
+    "method": "who_outbreaks",
+    "first_seen": "2027-01-01",
+    "published_date": "2026-12-31",
+    "event_date": "",
+    "notes": "Publication date from WHO outbreak listing; claims require review.",
+    "verification": "unverified",
+    "editorial_status": "inbox"
+  },
+  {
     "id": "2cf85222c6a1bdc0",
     "title": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
     "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood",

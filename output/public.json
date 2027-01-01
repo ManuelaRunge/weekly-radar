@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_date": "2026-12-28",
+  "generated_date": "2027-01-01",
   "status": "automated_source_discovery_not_independently_verified",
   "notice": "Source-linked leads only. Verify original publication dates, claims and events before relying on them. Inclusion does not imply endorsement.",
   "sections": [
@@ -8,6 +8,12 @@
       "id": "this_week",
       "title": "This week",
       "description": "Source items published within the last seven days",
+      "items": []
+    },
+    {
+      "id": "previous_week",
+      "title": "Also worth reading",
+      "description": "Source items dated 8–30 days ago",
       "items": [
         {
           "title": "Update to COVID-19 vaccine composition",
@@ -22,14 +28,7 @@
           "date": "2026-12-21",
           "publisher": "WHO Headlines",
           "topic": "Vaccines & immunisation"
-        }
-      ]
-    },
-    {
-      "id": "previous_week",
-      "title": "Also worth reading",
-      "description": "Source items dated 8–30 days ago",
-      "items": [
+        },
         {
           "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
           "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
@@ -232,34 +231,6 @@
           "date": "2026-12-02",
           "publisher": "WHO NTD",
           "topic": "Neglected tropical diseases"
-        },
-        {
-          "title": "Guidelines on the prevention of Treponema pallidum transmission through substances of human origin",
-          "url": "https://www.ecdc.europa.eu/en/publications-data/guidelines-prevention-treponema-pallidum-transmission-through-substances-human",
-          "date": "2026-12-01",
-          "publisher": "ECDC Guidance",
-          "topic": "Policy & guidelines"
-        },
-        {
-          "title": "AI use cases in global health: from campaign forms to epidemic dashboards",
-          "url": "https://www.bluesquarehub.com/ai-use-cases-global-health/",
-          "date": "2026-12-01",
-          "publisher": "Bluesquare",
-          "topic": "Digital health tools & systems"
-        },
-        {
-          "title": "One Region, three HIV epidemics: Why the European Region needs more than one response",
-          "url": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
-          "date": "2026-11-30",
-          "publisher": "ECDC News",
-          "topic": "Infectious disease research"
-        },
-        {
-          "title": "Joint animal and public health risk assessment of Shamonda virus in the European Union",
-          "url": "https://www.ecdc.europa.eu/en/publications-data/joint-animal-and-public-health-risk-assessment-shamonda-virus-european-union",
-          "date": "2026-11-30",
-          "publisher": "ECDC Risk assessments",
-          "topic": "Infectious disease research"
         }
       ]
     },

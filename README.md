@@ -10,17 +10,18 @@ Updated automatically with each successful weekly or manual workflow run. The se
 
 <!-- LATEST-BRIEFING:START -->
 
-## Selected links (2026-12-28)
+## Selected links (2027-01-01)
 
 > Automated source-linked leads, not independently verified findings.
 
 ### This week
 
-- **2026-12-23** [Update to COVID-19 vaccine composition](https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition) (WHO Headlines)
-- **2026-12-21** [Statement on the antigen composition of COVID-19 vaccines](https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines) (WHO Headlines)
+No eligible dated links in this section.
 
 ### Also worth reading
 
+- **2026-12-23** [Update to COVID-19 vaccine composition](https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition) (WHO Headlines)
+- **2026-12-21** [Statement on the antigen composition of COVID-19 vaccines](https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines) (WHO Headlines)
 - **2026-12-20** [WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola](https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola) (WHO Headlines)
 - **2026-12-18** [Call for nomination of experts - WHO Diagnostic Technical Advisory Group (DTAG) for Neglected Tropical Diseases](https://www.who.int/news-room/articles-detail/call-for-nomination-of-experts---who-diagnostic-technical-advisory-group-%28dtag%29-for-neglected-tropical-diseases) (WHO NTD)
 - **2026-12-18** [Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636) (WHO Disease Outbreak News)
@@ -50,10 +51,6 @@ Updated automatically with each successful weekly or manual workflow run. The se
 - **2026-12-03** [Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa](https://www.bluesquarehub.com/malaria-molecular-surveillance-national-data-repositories/) (Bluesquare)
 - **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
 - **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
-- **2026-12-01** [Guidelines on the prevention of Treponema pallidum transmission through substances of human origin](https://www.ecdc.europa.eu/en/publications-data/guidelines-prevention-treponema-pallidum-transmission-through-substances-human) (ECDC Guidance)
-- **2026-12-01** [AI use cases in global health: from campaign forms to epidemic dashboards](https://www.bluesquarehub.com/ai-use-cases-global-health/) (Bluesquare)
-- **2026-11-30** [One Region, three HIV epidemics: Why the European Region needs more than one response](https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response) (ECDC News)
-- **2026-11-30** [Joint animal and public health risk assessment of Shamonda virus in the European Union](https://www.ecdc.europa.eu/en/publications-data/joint-animal-and-public-health-risk-assessment-shamonda-virus-european-union) (ECDC Risk assessments)
 
 ### Upcoming events
 
@@ -64,22 +61,21 @@ Updated automatically with each successful weekly or manual workflow run. The se
 <details>
 <summary>Full source-linked briefing</summary>
 
-### RIDA Radar – briefing (2026-12-28)
+### RIDA Radar – briefing (2027-01-01)
 
 > Discovery candidates only. Verify dates, claims, event status and LinkedIn permalinks before sharing.
 
 News covers the previous 30 days, with the last 7 days first and WHO leading within each period. Upcoming events cover the next 180 days, soonest first. Undated leads remain in data/items.json and are excluded from recent news.
 
 #### Priority updates – last 7 days
+- **2026-12-31** [Middle East respiratory syndrome (MERS) - China](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639) (WHO Disease Outbreak News)
+
+#### Other updates – 8–30 days ago
 - **2026-12-24** [Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus](https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus) (WHO Headlines)
 - **2026-12-23** [Update to COVID-19 vaccine composition](https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition) (WHO Headlines)
 - **2026-12-22** [IPC South Sudan food insecurity and malnutrition analysis](https://www.who.int/news/item/22-12-2026-ipc-south-sudan-food-insecurity-and-malnutrition--analysis) (WHO Headlines)
 - **2026-12-21** [Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo](https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo) (WHO Headlines)
 - **2026-12-21** [Statement on the antigen composition of COVID-19 vaccines](https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines) (WHO Headlines)
-- **2026-12-21** [Plenary Sessions on YouTube](https://www.astmh.org/blog/December-2026/ASTMH-2026-Annual-Meeting-Plenaries-on-YouTube) (ASTMH News)
-- **2026-12-21** [Remembering Professor Vis Navaratnam](https://dndi.org/news/2026/remembering-professor-vis-navaratnam/) (DNDi)
-
-#### Other updates – 8–30 days ago
 - **2026-12-20** [Middle East respiratory syndrome (MERS) - China](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638) (WHO Disease Outbreak News)
 - **2026-12-20** [WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola](https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola) (WHO Headlines)
 - **2026-12-19** [Nipah virus infection-India](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634) (WHO Disease Outbreak News)
@@ -105,11 +101,6 @@ News covers the previous 30 days, with the last 7 days first and WHO leading wit
 - **2026-12-04** [Multi-country outbreak of cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#cholera-multi-country-outbreak) (WHO Weekly Epidemiological Record)
 - **2026-12-04** [Update on Chapare virus disease in the Plurinational State of Bolivia](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-48#chapare-update) (WHO Weekly Epidemiological Record)
 - **2026-12-03** [Arboviral diseases (chikungunya, dengue, Zika) - Global](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631) (WHO Disease Outbreak News)
-- **2026-12-02** [Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem) (WHO NTD)
-- **2026-12-01** [Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis](https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis) (WHO Headlines)
-- **2026-12-17** [From a workshop to a regional agenda: key takeaways from the Regional Health Campaign Integration Workshop](https://campaigneffectiveness.org/from-a-workshop-to-a-regional-agenda-key-takeaways-from-the-regional-health-campaign-integration-workshop/) (Campaign Effectiveness resources)
-- **2026-12-14** [Integrated Digitization of Health Campaigns: Results and Lessons from Four Countries](https://campaigneffectiveness.org/integrated-digitization-of-health-campaigns-results-and-lessons-from-four-countries/) (Campaign Effectiveness)
-- **2026-12-14** [Seeing the impact of a malaria plan as you build it, instantly and beyond pre-run scenarios: an OpenMalaria emulator in SNT Explorer](https://www.snt-toolbox.org/openmalaria-emulator-snt-explorer/) (SNT Toolbox)
 - **2026-12-09** [Performance-based financing in the DRC: digitalizing strategic purchasing since 2015](https://www.bluesquarehub.com/performance-based-financing-drc/) (Bluesquare)
 - **2026-12-03** [Bringing malaria molecular surveillance into national malaria data repositories: lessons from Addis Ababa](https://www.bluesquarehub.com/malaria-molecular-surveillance-national-data-repositories/) (Bluesquare)
 
